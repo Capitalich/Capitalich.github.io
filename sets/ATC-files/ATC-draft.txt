@@ -13,9 +13,9 @@
 		{
 			"name": "Bad Land Scavengers",
 			"rarity": "special",
-			"mana_cost": "{B}{G}",
+			"mana_cost": "{1}{G}",
 			"type": "Creature — Rogue",
-			"collector_number": "261",
+			"collector_number": "199",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/1.png"
 			}
@@ -25,7 +25,7 @@
 			"rarity": "special",
 			"mana_cost": "{3}{G}",
 			"type": "Enchantment",
-			"collector_number": "205",
+			"collector_number": "206",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/2.png"
 			}
@@ -35,7 +35,7 @@
 			"rarity": "special",
 			"mana_cost": "{G}",
 			"type": "Instant",
-			"collector_number": "206",
+			"collector_number": "207",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/3.png"
 			}
@@ -45,7 +45,7 @@
 			"rarity": "special",
 			"mana_cost": "{U/B}",
 			"type": "Creature — Bird Rabbit",
-			"collector_number": "275",
+			"collector_number": "277",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/4.png"
 			}
@@ -55,7 +55,7 @@
 			"rarity": "special",
 			"mana_cost": "{3}",
 			"type": "Artifact",
-			"collector_number": "298",
+			"collector_number": "300",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/5.png"
 			}
@@ -65,7 +65,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land",
-			"collector_number": "322",
+			"collector_number": "323",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/6.png"
 			}
@@ -75,7 +75,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{B}{R}",
 			"type": "Sorcery",
-			"collector_number": "249",
+			"collector_number": "251",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/7.png"
 			}
@@ -85,7 +85,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}",
 			"type": "Legendary Artifact",
-			"collector_number": "300",
+			"collector_number": "302",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/8.png"
 			}
@@ -95,7 +95,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land — Plains Swamp",
-			"collector_number": "324",
+			"collector_number": "325",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/9.png"
 			}
@@ -105,7 +105,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B}",
 			"type": "Sorcery",
-			"collector_number": "110",
+			"collector_number": "109",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/10.png"
 			}
@@ -115,7 +115,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "16",
+			"collector_number": "15",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/11.png"
 			}
@@ -125,7 +125,7 @@
 			"rarity": "special",
 			"mana_cost": "{3}",
 			"type": "Legendary Artifact",
-			"collector_number": "301",
+			"collector_number": "303",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/12.png"
 			}
@@ -135,7 +135,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land",
-			"collector_number": "327",
+			"collector_number": "328",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/13.png"
 			}
@@ -145,7 +145,7 @@
 			"rarity": "special",
 			"mana_cost": "{U/R}",
 			"type": "Sorcery",
-			"collector_number": "290",
+			"collector_number": "292",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/14.png"
 			}
@@ -155,7 +155,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land — Island Mountain",
-			"collector_number": "329",
+			"collector_number": "330",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/15.png"
 			}
@@ -165,7 +165,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Skeleton Ooze",
-			"collector_number": "209",
+			"collector_number": "211",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/16.png"
 			}
@@ -173,9 +173,9 @@
 		{
 			"name": "Oozer Infestation",
 			"rarity": "special",
-			"mana_cost": "{X}{X}{B}",
+			"mana_cost": "{2}{B}{B}",
 			"type": "Sorcery",
-			"collector_number": "136",
+			"collector_number": "135",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/17.png"
 			}
@@ -185,7 +185,7 @@
 			"rarity": "special",
 			"mana_cost": "{X}{U}",
 			"type": "Snow Sorcery",
-			"collector_number": "70",
+			"collector_number": "69",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/18.png"
 			}
@@ -195,7 +195,7 @@
 			"rarity": "special",
 			"mana_cost": "{U}{R}",
 			"type": "Snow Instant",
-			"collector_number": "260",
+			"collector_number": "262",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/19.png"
 			}
@@ -205,7 +205,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land — Swamp Mountain",
-			"collector_number": "339",
+			"collector_number": "340",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/20.png"
 			}
@@ -215,7 +215,7 @@
 			"rarity": "special",
 			"mana_cost": "{R}",
 			"type": "Instant",
-			"collector_number": "175",
+			"collector_number": "176",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/21.png"
 			}
@@ -225,7 +225,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "343",
+			"collector_number": "344",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/22.png"
 			}
@@ -235,7 +235,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B}",
 			"type": "Legendary Creature — Cat Assassin",
-			"collector_number": "130",
+			"collector_number": "129",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/23.png"
 			}
@@ -245,7 +245,7 @@
 			"rarity": "special",
 			"mana_cost": "{3}{W}{W}",
 			"type": "Creature — Jiggler",
-			"collector_number": "34",
+			"collector_number": "33",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/24.png"
 			}
@@ -255,7 +255,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{U}",
 			"type": "Snow Enchantment",
-			"collector_number": "87",
+			"collector_number": "86",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/25.png"
 			}
@@ -265,7 +265,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land — Mountain Forest",
-			"collector_number": "345",
+			"collector_number": "346",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/26.png"
 			}
@@ -275,7 +275,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Instant",
-			"collector_number": "79",
+			"collector_number": "78",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/27.png"
 			}
@@ -285,7 +285,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R}",
 			"type": "Instant",
-			"collector_number": "192",
+			"collector_number": "193",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/28.png"
 			}
@@ -295,7 +295,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land",
-			"collector_number": "348",
+			"collector_number": "349",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/29.png"
 			}
@@ -305,7 +305,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B}",
 			"type": "Sorcery",
-			"collector_number": "139",
+			"collector_number": "138",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/30.png"
 			}
@@ -315,7 +315,7 @@
 			"rarity": "special",
 			"mana_cost": "{G}{G}",
 			"type": "Sorcery",
-			"collector_number": "224",
+			"collector_number": "226",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/31.png"
 			}
@@ -323,9 +323,9 @@
 		{
 			"name": "Reach Through Time",
 			"rarity": "special",
-			"mana_cost": "{U}{U}",
+			"mana_cost": "{1}{U}",
 			"type": "Instant",
-			"collector_number": "86",
+			"collector_number": "85",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/32.png"
 			}
@@ -335,7 +335,7 @@
 			"rarity": "special",
 			"mana_cost": "{B}",
 			"type": "Sorcery",
-			"collector_number": "141",
+			"collector_number": "140",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/33.png"
 			}
@@ -343,9 +343,9 @@
 		{
 			"name": "Roughhousing",
 			"rarity": "special",
-			"mana_cost": "{2}{G}{G}",
+			"mana_cost": "{3}{G}{G}",
 			"type": "Sorcery",
-			"collector_number": "226",
+			"collector_number": "228",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/34.png"
 			}
@@ -355,7 +355,7 @@
 			"rarity": "special",
 			"mana_cost": "{U}",
 			"type": "Instant",
-			"collector_number": "96",
+			"collector_number": "95",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/35.png"
 			}
@@ -365,7 +365,7 @@
 			"rarity": "special",
 			"mana_cost": "{B}",
 			"type": "Artifact — Food",
-			"collector_number": "145",
+			"collector_number": "144",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/36.png"
 			}
@@ -373,9 +373,9 @@
 		{
 			"name": "Stuck Together",
 			"rarity": "special",
-			"mana_cost": "{W}",
-			"type": "Enchantment — Aura",
-			"collector_number": "49",
+			"mana_cost": "{4}{W}",
+			"type": "Enchantment",
+			"collector_number": "48",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/37.png"
 			}
@@ -385,7 +385,7 @@
 			"rarity": "special",
 			"mana_cost": "{B}{B}",
 			"type": "Instant",
-			"collector_number": "122",
+			"collector_number": "121",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/38.png"
 			}
@@ -395,7 +395,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land",
-			"collector_number": "352",
+			"collector_number": "353",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/39.png"
 			}
@@ -405,7 +405,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B}",
 			"type": "Sorcery",
-			"collector_number": "127",
+			"collector_number": "126",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/40.png"
 			}
@@ -415,7 +415,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{R}",
 			"type": "Artifact Creature — Equipment Shark",
-			"collector_number": "191",
+			"collector_number": "192",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/41.png"
 			}
@@ -425,17 +425,17 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land — Mountain Plains",
-			"collector_number": "354",
+			"collector_number": "355",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/42.png"
 			}
 		},
 		{
-			"name": "Volcanic Vision",
+			"name": "Fiery Imagination",
 			"rarity": "special",
-			"mana_cost": "{5}{R}{R}",
+			"mana_cost": "{2}{R}{R}",
 			"type": "Sorcery",
-			"collector_number": "194",
+			"collector_number": "157",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/43.png"
 			}
@@ -445,7 +445,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{U}",
 			"type": "Creature — Wizard Detective",
-			"collector_number": "101",
+			"collector_number": "100",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/44.png"
 			}
@@ -455,7 +455,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land — Forest Island",
-			"collector_number": "350",
+			"collector_number": "351",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/45.png"
 			}
@@ -465,7 +465,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land — Forest Plains",
-			"collector_number": "321",
+			"collector_number": "322",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/46.png"
 			}
@@ -475,7 +475,7 @@
 			"rarity": "special",
 			"mana_cost": "{B/R}{B/R}",
 			"type": "Legendary Creature — Human Rogue",
-			"collector_number": "279",
+			"collector_number": "281",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/47.png"
 			}
@@ -485,7 +485,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{B}",
 			"type": "Creature — Berserker",
-			"collector_number": "132",
+			"collector_number": "131",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/48.png"
 			}
@@ -495,7 +495,7 @@
 			"rarity": "special",
 			"mana_cost": "{B}{B}",
 			"type": "Creature — Zombie Horror",
-			"collector_number": "126",
+			"collector_number": "125",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/49.png"
 			}
@@ -505,7 +505,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B}",
 			"type": "Artifact Creature — Golem Assassin",
-			"collector_number": "117",
+			"collector_number": "116",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/50.png"
 			}
@@ -515,7 +515,7 @@
 			"rarity": "special",
 			"mana_cost": "{3}{B}{B}",
 			"type": "Creature — Candy Beast",
-			"collector_number": "140",
+			"collector_number": "139",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/51.png"
 			}
@@ -525,7 +525,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B}",
 			"type": "Legendary Creature — Warlock",
-			"collector_number": "128",
+			"collector_number": "127",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/52.png"
 			}
@@ -535,7 +535,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B}{B}",
 			"type": "Legendary Creature — Candy Warlock",
-			"collector_number": "137",
+			"collector_number": "136",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/53.png"
 			}
@@ -545,7 +545,7 @@
 			"rarity": "special",
 			"mana_cost": "{G}",
 			"type": "Creature — Scorpion",
-			"collector_number": "232",
+			"collector_number": "234",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/54.png"
 			}
@@ -555,7 +555,7 @@
 			"rarity": "special",
 			"mana_cost": "{G}",
 			"type": "Legendary Creature — Elephant",
-			"collector_number": "238",
+			"collector_number": "240",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/55.png"
 			}
@@ -565,7 +565,7 @@
 			"rarity": "special",
 			"mana_cost": "{G}",
 			"type": "Creature — Alien Elf",
-			"collector_number": "231",
+			"collector_number": "233",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/56.png"
 			}
@@ -575,7 +575,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{B/G}{B/G}",
 			"type": "Creature — Varmint",
-			"collector_number": "291",
+			"collector_number": "293",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/57.png"
 			}
@@ -585,7 +585,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{U}",
 			"type": "Legendary Snow Creature — Wizard Noble",
-			"collector_number": "69",
+			"collector_number": "68",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/58.png"
 			}
@@ -595,7 +595,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Cat Scientist",
-			"collector_number": "88",
+			"collector_number": "87",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/59.png"
 			}
@@ -605,7 +605,7 @@
 			"rarity": "special",
 			"mana_cost": "{U}",
 			"type": "Legendary Creature — Bird Peasant",
-			"collector_number": "57",
+			"collector_number": "56",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/60.png"
 			}
@@ -615,7 +615,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Wizard Rogue",
-			"collector_number": "58",
+			"collector_number": "57",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/61.png"
 			}
@@ -625,7 +625,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{U}{U}",
 			"type": "Creature — Shapeshifter",
-			"collector_number": "100",
+			"collector_number": "99",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/62.png"
 			}
@@ -635,7 +635,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Legendary Artifact — Equipment",
-			"collector_number": "37",
+			"collector_number": "36",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/63.png"
 			}
@@ -645,7 +645,7 @@
 			"rarity": "special",
 			"mana_cost": "{R}",
 			"type": "Sorcery",
-			"collector_number": "193",
+			"collector_number": "194",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/64.png"
 			}
@@ -665,7 +665,7 @@
 			"rarity": "special",
 			"mana_cost": "{3}{R}",
 			"type": "Creature — Alien Soldier",
-			"collector_number": "185",
+			"collector_number": "186",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/66.png"
 			}
@@ -675,7 +675,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{G}",
 			"type": "Enchantment",
-			"collector_number": "237",
+			"collector_number": "239",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/67.png"
 			}
@@ -685,7 +685,7 @@
 			"rarity": "special",
 			"mana_cost": "{5}{B}",
 			"type": "Instant",
-			"collector_number": "144",
+			"collector_number": "143",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/68.png"
 			}
@@ -695,7 +695,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{G}",
 			"type": "Instant",
-			"collector_number": "229",
+			"collector_number": "231",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/69.png"
 			}
@@ -703,9 +703,9 @@
 		{
 			"name": "Bear Emcee",
 			"rarity": "special",
-			"mana_cost": "{5}{G}",
+			"mana_cost": "{3}{G}",
 			"type": "Creature — Bear",
-			"collector_number": "200",
+			"collector_number": "201",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/70.png"
 			}
@@ -715,7 +715,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "44",
+			"collector_number": "43",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/71.png"
 			}
@@ -725,7 +725,7 @@
 			"rarity": "special",
 			"mana_cost": "{3}{W}{W}",
 			"type": "Sorcery",
-			"collector_number": "12",
+			"collector_number": "11",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/72.png"
 			}
@@ -735,7 +735,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{W}{W}",
 			"type": "Sorcery",
-			"collector_number": "52",
+			"collector_number": "51",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/73.png"
 			}
@@ -745,7 +745,7 @@
 			"rarity": "special",
 			"mana_cost": "{W}",
 			"type": "Creature — Candy",
-			"collector_number": "33",
+			"collector_number": "32",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/74.png"
 			}
@@ -755,7 +755,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}{U}",
 			"type": "Instant",
-			"collector_number": "65",
+			"collector_number": "64",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/75.png"
 			}
@@ -765,7 +765,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Enchantment",
-			"collector_number": "74",
+			"collector_number": "73",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/76.png"
 			}
@@ -775,7 +775,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Instant",
-			"collector_number": "83",
+			"collector_number": "82",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/77.png"
 			}
@@ -785,7 +785,7 @@
 			"rarity": "special",
 			"mana_cost": "{U}",
 			"type": "Instant",
-			"collector_number": "98",
+			"collector_number": "97",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/78.png"
 			}
@@ -795,7 +795,7 @@
 			"rarity": "special",
 			"mana_cost": "{G}",
 			"type": "Enchantment",
-			"collector_number": "202",
+			"collector_number": "203",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/79.png"
 			}
@@ -805,7 +805,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}",
 			"type": "Legendary Artifact Creature — Construct",
-			"collector_number": "307",
+			"collector_number": "308",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/80.png"
 			}
@@ -825,7 +825,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Snow Land — Kingdom",
-			"collector_number": "338",
+			"collector_number": "339",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/82.png"
 			}
@@ -835,7 +835,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "341",
+			"collector_number": "342",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/83.png"
 			}
@@ -845,7 +845,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "326",
+			"collector_number": "327",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/84.png"
 			}
@@ -855,7 +855,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{B}{R}",
 			"type": "Legendary Creature — Bear Bard",
-			"collector_number": "251",
+			"collector_number": "253",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/85.png"
 			}
@@ -865,7 +865,7 @@
 			"rarity": "special",
 			"mana_cost": "{7}{U}{B}",
 			"type": "Enchantment — Aura",
-			"collector_number": "247",
+			"collector_number": "249",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/86.png"
 			}
@@ -875,7 +875,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}",
 			"type": "Legendary Artifact — Toy",
-			"collector_number": "305",
+			"collector_number": "306",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/87.png"
 			}
@@ -885,7 +885,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land — Island Swamp",
-			"collector_number": "330",
+			"collector_number": "331",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/88.png"
 			}
@@ -895,7 +895,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land — Mountain Forest",
-			"collector_number": "344",
+			"collector_number": "345",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/89.png"
 			}
@@ -905,7 +905,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land — Swamp Forest",
-			"collector_number": "342",
+			"collector_number": "343",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/90.png"
 			}
@@ -915,7 +915,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land — Forest Plains",
-			"collector_number": "355",
+			"collector_number": "356",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/91.png"
 			}
@@ -925,7 +925,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land — Plains Swamp",
-			"collector_number": "323",
+			"collector_number": "324",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/92.png"
 			}
@@ -935,7 +935,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land — Swamp Mountain",
-			"collector_number": "346",
+			"collector_number": "347",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/93.png"
 			}
@@ -945,7 +945,7 @@
 			"rarity": "special",
 			"mana_cost": "{B/R}{B/R}",
 			"type": "Legendary Creature — Rogue Noble",
-			"collector_number": "278",
+			"collector_number": "280",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/94.png"
 			}
@@ -955,7 +955,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{G}",
 			"type": "Sorcery",
-			"collector_number": "239",
+			"collector_number": "241",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/95.png"
 			}
@@ -965,7 +965,7 @@
 			"rarity": "special",
 			"mana_cost": "{4}{U}{U}",
 			"type": "Legendary Creature — Elemental Giant",
-			"collector_number": "56",
+			"collector_number": "55",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/96.png"
 			}
@@ -975,7 +975,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{R}{R}",
 			"type": "Legendary Creature — Vampire Bard Noble",
-			"collector_number": "179",
+			"collector_number": "180",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/97.png"
 			}
@@ -985,7 +985,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B/G}",
 			"type": "Sorcery",
-			"collector_number": "292",
+			"collector_number": "294",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/98.png"
 			}
@@ -993,9 +993,9 @@
 		{
 			"name": "The Porcelain Lamb",
 			"rarity": "special",
-			"mana_cost": "{2}{W}",
+			"mana_cost": "{1}{W}",
 			"type": "Legendary Artifact",
-			"collector_number": "38",
+			"collector_number": "37",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/99.png"
 			}
@@ -1005,7 +1005,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Candy Bear",
-			"collector_number": "25",
+			"collector_number": "24",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/100.png"
 			}
@@ -1015,7 +1015,7 @@
 			"rarity": "special",
 			"mana_cost": "{W}",
 			"type": "Legendary Instant",
-			"collector_number": "28",
+			"collector_number": "27",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/101.png"
 			}
@@ -1025,7 +1025,7 @@
 			"rarity": "special",
 			"mana_cost": "{3}{U}",
 			"type": "Sorcery",
-			"collector_number": "64",
+			"collector_number": "63",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/102.png"
 			}
@@ -1035,7 +1035,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R}{W}",
 			"type": "Legendary Creature — Dog",
-			"collector_number": "264",
+			"collector_number": "266",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/103.png"
 			}
@@ -1045,7 +1045,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land — Forest Island",
-			"collector_number": "337",
+			"collector_number": "338",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/104.png"
 			}
@@ -1055,7 +1055,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land — Plains Island",
-			"collector_number": "353",
+			"collector_number": "354",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/105.png"
 			}
@@ -1065,7 +1065,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land — Island Mountain",
-			"collector_number": "359",
+			"collector_number": "360",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/106.png"
 			}
@@ -1075,7 +1075,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land — Mountain Plains",
-			"collector_number": "340",
+			"collector_number": "341",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/107.png"
 			}
@@ -1085,7 +1085,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land — Kingdom",
-			"collector_number": "317",
+			"collector_number": "318",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/108.png"
 			}
@@ -1095,7 +1095,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land — Plains Island",
-			"collector_number": "313",
+			"collector_number": "314",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/109.png"
 			}
@@ -1105,7 +1105,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land — Swamp Forest",
-			"collector_number": "332",
+			"collector_number": "333",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/110.png"
 			}
@@ -1115,7 +1115,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land — Island Swamp",
-			"collector_number": "312",
+			"collector_number": "313",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/111.png"
 			}
@@ -1125,7 +1125,7 @@
 			"rarity": "special",
 			"mana_cost": "{3}{B}{B}",
 			"type": "Legendary Creature — Cat Vampire",
-			"collector_number": "147",
+			"collector_number": "146",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/112.png"
 			}
@@ -1135,7 +1135,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B}",
 			"type": "Creature — Insect",
-			"collector_number": "112",
+			"collector_number": "111",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/113.png"
 			}
@@ -1145,7 +1145,7 @@
 			"rarity": "special",
 			"mana_cost": "{R}",
 			"type": "Creature — Insect Performer",
-			"collector_number": "156",
+			"collector_number": "155",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/114.png"
 			}
@@ -1155,7 +1155,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{G}",
 			"type": "Creature — Plant Wizard",
-			"collector_number": "214",
+			"collector_number": "216",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/115.png"
 			}
@@ -1165,7 +1165,7 @@
 			"rarity": "special",
 			"mana_cost": "{3}{G}",
 			"type": "Legendary Creature — Plant Wizard",
-			"collector_number": "216",
+			"collector_number": "218",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/116.png"
 			}
@@ -1185,7 +1185,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}",
 			"type": "Artifact",
-			"collector_number": "304",
+			"collector_number": "305",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/118.png"
 			}
@@ -1195,7 +1195,7 @@
 			"rarity": "special",
 			"mana_cost": "{W}{U}",
 			"type": "Legendary Creature — Candy Rat Scientist",
-			"collector_number": "246",
+			"collector_number": "248",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/119.png"
 			}
@@ -1203,9 +1203,9 @@
 		{
 			"name": "Earl of Lemongrab",
 			"rarity": "special",
-			"mana_cost": "{W}{B}",
+			"mana_cost": "{2}{W}{B}",
 			"type": "Legendary Creature — Candy Noble",
-			"collector_number": "258",
+			"collector_number": "260",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/120.png"
 			}
@@ -1215,7 +1215,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Instant",
-			"collector_number": "84",
+			"collector_number": "83",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/121.png"
 			}
@@ -1225,7 +1225,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Enchantment",
-			"collector_number": "90",
+			"collector_number": "89",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/122.png"
 			}
@@ -1233,9 +1233,9 @@
 		{
 			"name": "Mr. Cupcake",
 			"rarity": "special",
-			"mana_cost": "{W}",
+			"mana_cost": "{1}{W}",
 			"type": "Legendary Creature — Candy Citizen",
-			"collector_number": "35",
+			"collector_number": "34",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/123.png"
 			}
@@ -1245,7 +1245,7 @@
 			"rarity": "special",
 			"mana_cost": "{3}",
 			"type": "Artifact — Book",
-			"collector_number": "306",
+			"collector_number": "307",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/124.png"
 			}
@@ -1255,7 +1255,7 @@
 			"rarity": "special",
 			"mana_cost": "{U}",
 			"type": "Creature — Candy Rogue",
-			"collector_number": "94",
+			"collector_number": "93",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/125.png"
 			}
@@ -1265,7 +1265,7 @@
 			"rarity": "special",
 			"mana_cost": "{W}{U}",
 			"type": "Instant",
-			"collector_number": "244",
+			"collector_number": "246",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/126.png"
 			}
@@ -1275,7 +1275,7 @@
 			"rarity": "special",
 			"mana_cost": "{W}",
 			"type": "Creature — Candy Soldier",
-			"collector_number": "36",
+			"collector_number": "35",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/127.png"
 			}
@@ -1285,7 +1285,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Sorcery",
-			"collector_number": "18",
+			"collector_number": "17",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/128.png"
 			}
@@ -1293,9 +1293,9 @@
 		{
 			"name": "Inevitable Return",
 			"rarity": "special",
-			"mana_cost": "{3}{B}{B}",
+			"mana_cost": "{2}{B}{B}",
 			"type": "Sorcery",
-			"collector_number": "123",
+			"collector_number": "122",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/129.png"
 			}
@@ -1305,7 +1305,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B}",
 			"type": "Instant",
-			"collector_number": "120",
+			"collector_number": "119",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/130.png"
 			}
@@ -1315,7 +1315,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{G}",
 			"type": "Legendary Enchantment — Aura",
-			"collector_number": "213",
+			"collector_number": "215",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/131.png"
 			}
@@ -1325,7 +1325,7 @@
 			"rarity": "special",
 			"mana_cost": "{G/U}{G/U}",
 			"type": "Sorcery",
-			"collector_number": "296",
+			"collector_number": "298",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/132.png"
 			}
@@ -1335,7 +1335,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{G}{G}",
 			"type": "Legendary Creature — Human Scout",
-			"collector_number": "233",
+			"collector_number": "235",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/133.png"
 			}
@@ -1343,9 +1343,9 @@
 		{
 			"name": "Knife Storm",
 			"rarity": "special",
-			"mana_cost": "{1}{R}{R}",
+			"mana_cost": "{2}{R}{R}",
 			"type": "Sorcery",
-			"collector_number": "176",
+			"collector_number": "177",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/134.png"
 			}
@@ -1355,7 +1355,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Wizard",
-			"collector_number": "180",
+			"collector_number": "181",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/135.png"
 			}
@@ -1365,7 +1365,7 @@
 			"rarity": "special",
 			"mana_cost": "{R}",
 			"type": "Sorcery",
-			"collector_number": "152",
+			"collector_number": "151",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/136.png"
 			}
@@ -1375,7 +1375,7 @@
 			"rarity": "special",
 			"mana_cost": "{R}",
 			"type": "Sorcery",
-			"collector_number": "188",
+			"collector_number": "189",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/137.png"
 			}
@@ -1385,19 +1385,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}{U}",
 			"type": "Instant",
-			"collector_number": "85",
+			"collector_number": "84",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/138.png"
-			}
-		},
-		{
-			"name": "Sabotage",
-			"rarity": "special",
-			"mana_cost": "{R}",
-			"type": "Instant",
-			"collector_number": "182",
-			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/139.png"
 			}
 		},
 		{
@@ -1405,9 +1395,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Legendary Creature — Plant Noble",
-			"collector_number": "17",
+			"collector_number": "16",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/140.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/139.png"
 			}
 		},
 		{
@@ -1415,9 +1405,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Enchantment",
-			"collector_number": "9",
+			"collector_number": "8",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/141.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/140.png"
 			}
 		},
 		{
@@ -1425,9 +1415,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U/R}{U/R}",
 			"type": "Legendary Creature — Human Wizard",
-			"collector_number": "288",
+			"collector_number": "290",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/142.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/141.png"
 			}
 		},
 		{
@@ -1435,9 +1425,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}{U/B}{U/B}",
 			"type": "Legendary Creature — Thrull Scientist",
-			"collector_number": "277",
+			"collector_number": "279",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/143.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/142.png"
 			}
 		},
 		{
@@ -1445,9 +1435,9 @@
 			"rarity": "special",
 			"mana_cost": "{W}{U}{B}",
 			"type": "Legendary Creature — Candy Scientist",
-			"collector_number": "272",
+			"collector_number": "274",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/144.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/143.png"
 			}
 		},
 		{
@@ -1455,9 +1445,9 @@
 			"rarity": "special",
 			"mana_cost": "{6}{R}",
 			"type": "Creature — Salamander",
-			"collector_number": "165",
+			"collector_number": "166",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/145.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/144.png"
 			}
 		},
 		{
@@ -1465,9 +1455,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{G}",
 			"type": "Enchantment",
-			"collector_number": "241",
+			"collector_number": "243",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/146.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/145.png"
 			}
 		},
 		{
@@ -1475,9 +1465,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{W/U}{W/U}",
 			"type": "Artifact Creature — Golem",
-			"collector_number": "273",
+			"collector_number": "275",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/147.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/146.png"
 			}
 		},
 		{
@@ -1485,9 +1475,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{U}",
 			"type": "Artifact",
-			"collector_number": "93",
+			"collector_number": "92",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/148.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/147.png"
 			}
 		},
 		{
@@ -1495,9 +1485,9 @@
 			"rarity": "special",
 			"mana_cost": "{4}{U}{U}",
 			"type": "Sorcery",
-			"collector_number": "62",
+			"collector_number": "61",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/149.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/148.png"
 			}
 		},
 		{
@@ -1505,9 +1495,9 @@
 			"rarity": "special",
 			"mana_cost": "{U}",
 			"type": "Sorcery",
-			"collector_number": "91",
+			"collector_number": "90",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/150.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/149.png"
 			}
 		},
 		{
@@ -1515,9 +1505,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}{R}",
 			"type": "Legendary Creature — Wizard",
-			"collector_number": "177",
+			"collector_number": "178",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/151.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/150.png"
 			}
 		},
 		{
@@ -1525,9 +1515,9 @@
 			"rarity": "special",
 			"mana_cost": "{B}",
 			"type": "Sorcery",
-			"collector_number": "142",
+			"collector_number": "141",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/152.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/151.png"
 			}
 		},
 		{
@@ -1537,7 +1527,7 @@
 			"type": "Legendary Creature — Elemental Noble",
 			"collector_number": "162",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/153.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/152.png"
 			}
 		},
 		{
@@ -1547,7 +1537,7 @@
 			"type": "Artifact — Equipment",
 			"collector_number": "164",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/154.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/153.png"
 			}
 		},
 		{
@@ -1555,9 +1545,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{R}",
 			"type": "Instant",
-			"collector_number": "166",
+			"collector_number": "167",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/155.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/154.png"
 			}
 		},
 		{
@@ -1565,9 +1555,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land",
-			"collector_number": "311",
+			"collector_number": "312",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/156.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/155.png"
 			}
 		},
 		{
@@ -1575,9 +1565,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{B}{B}",
 			"type": "Sorcery",
-			"collector_number": "148",
+			"collector_number": "147",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/157.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/156.png"
 			}
 		},
 		{
@@ -1585,9 +1575,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R}{G}",
 			"type": "Sorcery",
-			"collector_number": "253",
+			"collector_number": "255",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/158.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/157.png"
 			}
 		},
 		{
@@ -1595,9 +1585,9 @@
 			"rarity": "special",
 			"mana_cost": "{B}{R}",
 			"type": "Sorcery",
-			"collector_number": "250",
+			"collector_number": "252",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/159.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/158.png"
 			}
 		},
 		{
@@ -1605,9 +1595,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R}{W}",
 			"type": "Sorcery",
-			"collector_number": "266",
+			"collector_number": "268",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/160.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/159.png"
 			}
 		},
 		{
@@ -1615,9 +1605,9 @@
 			"rarity": "special",
 			"mana_cost": "{6}{W}{W}",
 			"type": "Sorcery",
-			"collector_number": "22",
+			"collector_number": "21",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/161.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/160.png"
 			}
 		},
 		{
@@ -1625,9 +1615,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "356",
+			"collector_number": "357",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/162.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/161.png"
 			}
 		},
 		{
@@ -1635,9 +1625,9 @@
 			"rarity": "special",
 			"mana_cost": "{U}",
 			"type": "Legendary Enchantment",
-			"collector_number": "81",
+			"collector_number": "80",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/163.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/162.png"
 			}
 		},
 		{
@@ -1645,9 +1635,9 @@
 			"rarity": "special",
 			"mana_cost": "{G}",
 			"type": "Artifact Creature — Knight",
-			"collector_number": "204",
+			"collector_number": "205",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/164.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/163.png"
 			}
 		},
 		{
@@ -1655,9 +1645,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}{B}",
 			"type": "Legendary Creature — Nightmare Noble",
-			"collector_number": "133",
+			"collector_number": "132",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/165.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/164.png"
 			}
 		},
 		{
@@ -1665,9 +1655,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Goblin Warrior",
-			"collector_number": "151",
+			"collector_number": "150",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/166.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/165.png"
 			}
 		},
 		{
@@ -1675,9 +1665,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Snow Creature — Elemental Scout",
-			"collector_number": "71",
+			"collector_number": "70",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/167.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/166.png"
 			}
 		},
 		{
@@ -1685,9 +1675,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}",
 			"type": "Artifact",
-			"collector_number": "309",
+			"collector_number": "310",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/168.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/167.png"
 			}
 		},
 		{
@@ -1695,9 +1685,9 @@
 			"rarity": "special",
 			"mana_cost": "{W}",
 			"type": "Artifact Creature — Golem",
-			"collector_number": "21",
+			"collector_number": "20",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/169.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/168.png"
 			}
 		},
 		{
@@ -1705,19 +1695,19 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B}",
 			"type": "Instant",
-			"collector_number": "115",
+			"collector_number": "114",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/170.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/169.png"
 			}
 		},
 		{
 			"name": "Tyranny to Transcendentalism",
 			"rarity": "special",
-			"mana_cost": "{W}",
+			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "51",
+			"collector_number": "50",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/171.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/170.png"
 			}
 		},
 		{
@@ -1725,9 +1715,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{G}",
 			"type": "Instant",
-			"collector_number": "211",
+			"collector_number": "213",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/172.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/171.png"
 			}
 		},
 		{
@@ -1735,9 +1725,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Peasant",
-			"collector_number": "236",
+			"collector_number": "238",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/173.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/172.png"
 			}
 		},
 		{
@@ -1745,9 +1735,9 @@
 			"rarity": "special",
 			"mana_cost": "{W}",
 			"type": "Instant",
-			"collector_number": "29",
+			"collector_number": "28",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/174.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/173.png"
 			}
 		},
 		{
@@ -1755,9 +1745,9 @@
 			"rarity": "special",
 			"mana_cost": "{4}{R}",
 			"type": "Enchantment",
-			"collector_number": "187",
+			"collector_number": "188",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/175.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/174.png"
 			}
 		},
 		{
@@ -1765,9 +1755,9 @@
 			"rarity": "special",
 			"mana_cost": "{W}",
 			"type": "Sorcery",
-			"collector_number": "24",
+			"collector_number": "23",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/176.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/175.png"
 			}
 		},
 		{
@@ -1775,9 +1765,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}",
 			"type": "Legendary Artifact Creature — Scarecrow Noble",
-			"collector_number": "308",
+			"collector_number": "309",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/177.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/176.png"
 			}
 		},
 		{
@@ -1785,9 +1775,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}{U}",
 			"type": "Snow Creature — Elemental Golem",
-			"collector_number": "95",
+			"collector_number": "94",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/178.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/177.png"
 			}
 		},
 		{
@@ -1795,9 +1785,9 @@
 			"rarity": "special",
 			"mana_cost": "{R}",
 			"type": "Legendary Creature — Manticore",
-			"collector_number": "190",
+			"collector_number": "191",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/179.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/178.png"
 			}
 		},
 		{
@@ -1805,9 +1795,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{G}",
 			"type": "Enchantment Creature — Nymph",
-			"collector_number": "222",
+			"collector_number": "224",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/180.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/179.png"
 			}
 		},
 		{
@@ -1815,9 +1805,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Legendary Creature — Dinosaur",
-			"collector_number": "68",
+			"collector_number": "67",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/181.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/180.png"
 			}
 		},
 		{
@@ -1825,9 +1815,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Candy Snail",
-			"collector_number": "23",
+			"collector_number": "22",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/182.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/181.png"
 			}
 		},
 		{
@@ -1835,9 +1825,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Enchantment",
-			"collector_number": "32",
+			"collector_number": "31",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/183.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/182.png"
 			}
 		},
 		{
@@ -1845,9 +1835,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{G}{G}",
 			"type": "Creature — Raccoon",
-			"collector_number": "240",
+			"collector_number": "242",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/184.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/183.png"
 			}
 		},
 		{
@@ -1855,9 +1845,9 @@
 			"rarity": "special",
 			"mana_cost": "{4}{U}",
 			"type": "Instant",
-			"collector_number": "80",
+			"collector_number": "79",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/185.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/184.png"
 			}
 		},
 		{
@@ -1865,9 +1855,9 @@
 			"rarity": "special",
 			"mana_cost": "{G}{G}",
 			"type": "Legendary Creature — Dog Detective",
-			"collector_number": "235",
+			"collector_number": "237",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/186.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/185.png"
 			}
 		},
 		{
@@ -1875,9 +1865,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{G}",
 			"type": "Legendary Creature — Worm",
-			"collector_number": "227",
+			"collector_number": "229",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/187.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/186.png"
 			}
 		},
 		{
@@ -1885,9 +1875,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}{R/G}{R/G}",
 			"type": "Legendary Creature — Dog Hero",
-			"collector_number": "281",
+			"collector_number": "283",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/188.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/187.png"
 			}
 		},
 		{
@@ -1895,9 +1885,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}",
 			"type": "Legendary Artifact Creature — Robot",
-			"collector_number": "297",
+			"collector_number": "299",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/189.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/188.png"
 			}
 		},
 		{
@@ -1905,9 +1895,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Lard",
-			"collector_number": "45",
+			"collector_number": "44",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/190.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/189.png"
 			}
 		},
 		{
@@ -1915,9 +1905,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "316",
+			"collector_number": "317",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/191.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/190.png"
 			}
 		},
 		{
@@ -1925,9 +1915,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "333",
+			"collector_number": "334",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/192.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/191.png"
 			}
 		},
 		{
@@ -1935,9 +1925,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "349",
+			"collector_number": "350",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/193.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/192.png"
 			}
 		},
 		{
@@ -1945,9 +1935,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "357",
+			"collector_number": "358",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/194.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/193.png"
 			}
 		},
 		{
@@ -1955,9 +1945,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "315",
+			"collector_number": "316",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/195.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/194.png"
 			}
 		},
 		{
@@ -1965,9 +1955,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land",
-			"collector_number": "336",
+			"collector_number": "337",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/196.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/195.png"
 			}
 		},
 		{
@@ -1975,9 +1965,9 @@
 			"rarity": "special",
 			"mana_cost": "{6}{U}{U}",
 			"type": "Creature — Horror",
-			"collector_number": "73",
+			"collector_number": "72",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/197.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/196.png"
 			}
 		},
 		{
@@ -1985,9 +1975,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Enchantment",
-			"collector_number": "43",
+			"collector_number": "42",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/198.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/197.png"
 			}
 		},
 		{
@@ -1995,9 +1985,9 @@
 			"rarity": "special",
 			"mana_cost": "{W}",
 			"type": "Instant",
-			"collector_number": "26",
+			"collector_number": "25",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/199.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/198.png"
 			}
 		},
 		{
@@ -2005,9 +1995,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{R}{R}",
 			"type": "Creature — Wizard",
-			"collector_number": "181",
+			"collector_number": "182",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/200.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/199.png"
 			}
 		},
 		{
@@ -2015,9 +2005,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{W}{W}",
 			"type": "Sorcery",
-			"collector_number": "11",
+			"collector_number": "10",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/201.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/200.png"
 			}
 		},
 		{
@@ -2025,9 +2015,9 @@
 			"rarity": "special",
 			"mana_cost": "{4}{U}",
 			"type": "Legendary Creature — Bird",
-			"collector_number": "76",
+			"collector_number": "75",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/202.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/201.png"
 			}
 		},
 		{
@@ -2035,9 +2025,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{G}{W}",
 			"type": "Creature — Fungus",
-			"collector_number": "256",
+			"collector_number": "258",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/203.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/202.png"
 			}
 		},
 		{
@@ -2045,9 +2035,9 @@
 			"rarity": "special",
 			"mana_cost": "{W/B}",
 			"type": "Legendary Creature — Candy Citizen",
-			"collector_number": "286",
+			"collector_number": "288",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/204.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/203.png"
 			}
 		},
 		{
@@ -2055,9 +2045,9 @@
 			"rarity": "special",
 			"mana_cost": "{R}",
 			"type": "Instant",
-			"collector_number": "183",
+			"collector_number": "184",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/205.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/204.png"
 			}
 		},
 		{
@@ -2065,9 +2055,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{R/G}{R/G}",
 			"type": "Creature — Insect",
-			"collector_number": "280",
+			"collector_number": "282",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/206.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/205.png"
 			}
 		},
 		{
@@ -2075,9 +2065,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R}",
 			"type": "Legendary Creature — Wizard Performer",
-			"collector_number": "155",
+			"collector_number": "154",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/207.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/206.png"
 			}
 		},
 		{
@@ -2085,9 +2075,9 @@
 			"rarity": "special",
 			"mana_cost": "{4}{G}{G}",
 			"type": "Creature — Plant",
-			"collector_number": "215",
+			"collector_number": "217",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/208.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/207.png"
 			}
 		},
 		{
@@ -2095,9 +2085,9 @@
 			"rarity": "special",
 			"mana_cost": "{5}{G}{G}",
 			"type": "Legendary Creature — Bear",
-			"collector_number": "221",
+			"collector_number": "223",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/209.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/208.png"
 			}
 		},
 		{
@@ -2105,9 +2095,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}{R}",
 			"type": "Sorcery",
-			"collector_number": "154",
+			"collector_number": "153",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/210.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/209.png"
 			}
 		},
 		{
@@ -2115,9 +2105,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{W}",
 			"type": "Legendary Creature — Rainicorn",
-			"collector_number": "31",
+			"collector_number": "30",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/211.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/210.png"
 			}
 		},
 		{
@@ -2125,9 +2115,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Goblin Berserker",
-			"collector_number": "153",
+			"collector_number": "152",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/212.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/211.png"
 			}
 		},
 		{
@@ -2135,9 +2125,9 @@
 			"rarity": "special",
 			"mana_cost": "{G}",
 			"type": "Enchantment Creature — Plant Demon",
-			"collector_number": "212",
+			"collector_number": "214",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/213.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/212.png"
 			}
 		},
 		{
@@ -2145,9 +2135,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B}{G}",
 			"type": "Legendary Creature — Elder Giant",
-			"collector_number": "262",
+			"collector_number": "263",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/214.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/213.png"
 			}
 		},
 		{
@@ -2155,9 +2145,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R}",
 			"type": "Legendary Artifact Creature — Golem Bard",
-			"collector_number": "168",
+			"collector_number": "169",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/215.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/214.png"
 			}
 		},
 		{
@@ -2167,7 +2157,7 @@
 			"type": "Creature — Egg",
 			"collector_number": "1",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/216.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/215.png"
 			}
 		},
 		{
@@ -2175,9 +2165,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}",
 			"type": "Legendary Artifact",
-			"collector_number": "302",
+			"collector_number": "304",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/217.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/216.png"
 			}
 		},
 		{
@@ -2185,9 +2175,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{G}",
 			"type": "Legendary Creature — Dog Performer",
-			"collector_number": "242",
+			"collector_number": "244",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/218.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/217.png"
 			}
 		},
 		{
@@ -2195,19 +2185,19 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R}",
 			"type": "Legendary Creature — Dog Bard",
-			"collector_number": "174",
+			"collector_number": "175",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/219.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/218.png"
 			}
 		},
 		{
 			"name": "Lumpy Space Princess",
 			"rarity": "special",
-			"mana_cost": "{C}",
+			"mana_cost": "{3}",
 			"type": "Legendary Creature — Lumpy Noble",
-			"collector_number": "4",
+			"collector_number": "3",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/220.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/219.png"
 			}
 		},
 		{
@@ -2215,9 +2205,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{B}{B}",
 			"type": "Enchantment",
-			"collector_number": "104",
+			"collector_number": "103",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/221.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/220.png"
 			}
 		},
 		{
@@ -2225,9 +2215,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B}",
 			"type": "Legendary Creature — Knight",
-			"collector_number": "146",
+			"collector_number": "145",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/222.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/221.png"
 			}
 		},
 		{
@@ -2235,9 +2225,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Legendary Creature — Candy Artificer",
-			"collector_number": "7",
+			"collector_number": "6",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/223.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/222.png"
 			}
 		},
 		{
@@ -2245,9 +2235,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land",
-			"collector_number": "335",
+			"collector_number": "336",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/224.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/223.png"
 			}
 		},
 		{
@@ -2255,9 +2245,9 @@
 			"rarity": "special",
 			"mana_cost": "{4}{G}{U}",
 			"type": "Artifact Creature — Robot",
-			"collector_number": "268",
+			"collector_number": "270",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/225.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/224.png"
 			}
 		},
 		{
@@ -2265,9 +2255,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Lard",
-			"collector_number": "89",
+			"collector_number": "88",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/226.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/225.png"
 			}
 		},
 		{
@@ -2275,9 +2265,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{R}{G}",
 			"type": "Artifact Creature — Wolf Lard",
-			"collector_number": "254",
+			"collector_number": "256",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/227.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/226.png"
 			}
 		},
 		{
@@ -2285,9 +2275,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{G/W}{G/W}",
 			"type": "Legendary Creature — Plant Noble",
-			"collector_number": "284",
+			"collector_number": "286",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/228.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/227.png"
 			}
 		},
 		{
@@ -2295,9 +2285,9 @@
 			"rarity": "special",
 			"mana_cost": "{B}{B}",
 			"type": "Legendary Creature — Goblin Wizard",
-			"collector_number": "149",
+			"collector_number": "148",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/229.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/228.png"
 			}
 		},
 		{
@@ -2305,9 +2295,9 @@
 			"rarity": "special",
 			"mana_cost": "{U}",
 			"type": "Legendary Creature — Human Scientist",
-			"collector_number": "75",
+			"collector_number": "74",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/230.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/229.png"
 			}
 		},
 		{
@@ -2315,9 +2305,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Legendary Creature — Candy Citizen",
-			"collector_number": "47",
+			"collector_number": "46",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/231.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/230.png"
 			}
 		},
 		{
@@ -2325,9 +2315,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{U}",
 			"type": "Legendary Creature — Wizard",
-			"collector_number": "97",
+			"collector_number": "96",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/232.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/231.png"
 			}
 		},
 		{
@@ -2335,9 +2325,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}{G}{G}",
 			"type": "Creature — Coyote Mutant",
-			"collector_number": "243",
+			"collector_number": "245",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/233.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/232.png"
 			}
 		},
 		{
@@ -2345,9 +2335,9 @@
 			"rarity": "special",
 			"mana_cost": "{4}{W/B}{W/B}",
 			"type": "Legendary Creature — Candy Giant",
-			"collector_number": "287",
+			"collector_number": "289",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/234.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/233.png"
 			}
 		},
 		{
@@ -2355,9 +2345,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}{B}{R}",
 			"type": "Legendary Creature — Frog Wizard",
-			"collector_number": "270",
+			"collector_number": "272",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/235.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/234.png"
 			}
 		},
 		{
@@ -2365,9 +2355,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{G}",
 			"type": "Legendary Creature — Giant Warrior",
-			"collector_number": "201",
+			"collector_number": "202",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/236.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/235.png"
 			}
 		},
 		{
@@ -2377,7 +2367,7 @@
 			"type": "Sorcery",
 			"collector_number": "196",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/237.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/236.png"
 			}
 		},
 		{
@@ -2385,9 +2375,9 @@
 			"rarity": "special",
 			"mana_cost": "{U}",
 			"type": "Sorcery",
-			"collector_number": "72",
+			"collector_number": "71",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/238.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/237.png"
 			}
 		},
 		{
@@ -2395,9 +2385,9 @@
 			"rarity": "special",
 			"mana_cost": "{B}{B}",
 			"type": "Legendary Enchantment",
-			"collector_number": "114",
+			"collector_number": "113",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/239.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/238.png"
 			}
 		},
 		{
@@ -2405,9 +2395,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Artifact Land",
-			"collector_number": "325",
+			"collector_number": "326",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/240.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/239.png"
 			}
 		},
 		{
@@ -2415,19 +2405,19 @@
 			"rarity": "special",
 			"mana_cost": "{4}{G}{G}",
 			"type": "Legendary Creature — Giant",
-			"collector_number": "234",
+			"collector_number": "236",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/241.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/240.png"
 			}
 		},
 		{
 			"name": "Grody Ghost",
 			"rarity": "special",
-			"mana_cost": "{2}{B}",
+			"mana_cost": "{1}{B}",
 			"type": "Enchantment Creature — Spirit",
-			"collector_number": "119",
+			"collector_number": "118",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/242.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/241.png"
 			}
 		},
 		{
@@ -2437,17 +2427,7 @@
 			"type": "Basic Land — Plains",
 			"collector_number": "362",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/243.png"
-			}
-		},
-		{
-			"name": "Plains",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Basic Land — Plains",
-			"collector_number": "361",
-			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/244.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/242.png"
 			}
 		},
 		{
@@ -2457,7 +2437,17 @@
 			"type": "Basic Land — Plains",
 			"collector_number": "363",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/245.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/243.png"
+			}
+		},
+		{
+			"name": "Plains",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "364",
+			"image_uris": {
+				"en": "https://capitalich.github.io/sets/ATC-files/img/244.png"
 			}
 		},
 		{
@@ -2466,6 +2456,16 @@
 			"mana_cost": "",
 			"type": "Basic Land — Island",
 			"collector_number": "366",
+			"image_uris": {
+				"en": "https://capitalich.github.io/sets/ATC-files/img/245.png"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "367",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/246.png"
 			}
@@ -2481,11 +2481,11 @@
 			}
 		},
 		{
-			"name": "Island",
+			"name": "Swamp",
 			"rarity": "special",
 			"mana_cost": "",
-			"type": "Basic Land — Island",
-			"collector_number": "364",
+			"type": "Basic Land — Swamp",
+			"collector_number": "370",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/248.png"
 			}
@@ -2505,17 +2505,17 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Basic Land — Swamp",
-			"collector_number": "367",
+			"collector_number": "369",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/250.png"
 			}
 		},
 		{
-			"name": "Swamp",
+			"name": "Mountain",
 			"rarity": "special",
 			"mana_cost": "",
-			"type": "Basic Land — Swamp",
-			"collector_number": "369",
+			"type": "Basic Land — Mountain",
+			"collector_number": "371",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/251.png"
 			}
@@ -2535,17 +2535,17 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Basic Land — Mountain",
-			"collector_number": "371",
+			"collector_number": "373",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/253.png"
 			}
 		},
 		{
-			"name": "Mountain",
+			"name": "Forest",
 			"rarity": "special",
 			"mana_cost": "",
-			"type": "Basic Land — Mountain",
-			"collector_number": "370",
+			"type": "Basic Land — Forest",
+			"collector_number": "376",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/254.png"
 			}
@@ -2555,7 +2555,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Basic Land — Forest",
-			"collector_number": "373",
+			"collector_number": "375",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/255.png"
 			}
@@ -2571,23 +2571,13 @@
 			}
 		},
 		{
-			"name": "Forest",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Basic Land — Forest",
-			"collector_number": "375",
-			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/257.png"
-			}
-		},
-		{
 			"name": "Simon Petrikov",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Emblem — Simon",
-			"collector_number": "46",
+			"collector_number": "45",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/258.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/257.png"
 			}
 		},
 		{
@@ -2595,9 +2585,9 @@
 			"rarity": "special",
 			"mana_cost": "{G/W}",
 			"type": "Instant",
-			"collector_number": "282",
+			"collector_number": "284",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/259.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/258.png"
 			}
 		},
 		{
@@ -2605,9 +2595,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}{U}",
 			"type": "Instant",
-			"collector_number": "61",
+			"collector_number": "60",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/260.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/259.png"
 			}
 		},
 		{
@@ -2615,9 +2605,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{W}",
 			"type": "Sorcery",
-			"collector_number": "20",
+			"collector_number": "19",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/261.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/260.png"
 			}
 		},
 		{
@@ -2625,9 +2615,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B}",
 			"type": "Enchantment — Aura",
-			"collector_number": "107",
+			"collector_number": "106",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/262.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/261.png"
 			}
 		},
 		{
@@ -2635,9 +2625,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{B}",
 			"type": "Sorcery",
-			"collector_number": "109",
+			"collector_number": "108",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/263.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/262.png"
 			}
 		},
 		{
@@ -2645,9 +2635,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B}",
 			"type": "Sorcery",
-			"collector_number": "113",
+			"collector_number": "112",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/264.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/263.png"
 			}
 		},
 		{
@@ -2655,9 +2645,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B}{B}",
 			"type": "Instant",
-			"collector_number": "143",
+			"collector_number": "142",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/265.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/264.png"
 			}
 		},
 		{
@@ -2665,9 +2655,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R}",
 			"type": "Instant",
-			"collector_number": "184",
+			"collector_number": "185",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/266.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/265.png"
 			}
 		},
 		{
@@ -2675,9 +2665,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}{G}",
 			"type": "Creature — Candy Bard",
-			"collector_number": "199",
+			"collector_number": "200",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/267.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/266.png"
 			}
 		},
 		{
@@ -2685,29 +2675,29 @@
 			"rarity": "special",
 			"mana_cost": "{G}",
 			"type": "Instant",
-			"collector_number": "210",
+			"collector_number": "212",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/268.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/267.png"
 			}
 		},
 		{
 			"name": "New Death",
 			"rarity": "special",
-			"mana_cost": "{4}{B}{B}",
+			"mana_cost": "{5}{B}",
 			"type": "Legendary Creature — Snake Specter",
-			"collector_number": "131",
+			"collector_number": "130",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/269.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/268.png"
 			}
 		},
 		{
 			"name": "Gloat",
 			"rarity": "special",
-			"mana_cost": "{1}{R}",
+			"mana_cost": "{2}{R}",
 			"type": "Sorcery",
-			"collector_number": "169",
+			"collector_number": "170",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/270.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/269.png"
 			}
 		},
 		{
@@ -2715,9 +2705,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{R}",
 			"type": "Snow Instant",
-			"collector_number": "167",
+			"collector_number": "168",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/271.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/270.png"
 			}
 		},
 		{
@@ -2725,9 +2715,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B}",
 			"type": "Creature — Candy",
-			"collector_number": "138",
+			"collector_number": "137",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/272.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/271.png"
 			}
 		},
 		{
@@ -2735,9 +2725,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}{W}",
 			"type": "Instant",
-			"collector_number": "40",
+			"collector_number": "39",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/273.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/272.png"
 			}
 		},
 		{
@@ -2745,9 +2735,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}{R}{G}{W}",
 			"type": "Legendary Creature — Human Hero",
-			"collector_number": "271",
+			"collector_number": "273",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/274.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/273.png"
 			}
 		},
 		{
@@ -2755,9 +2745,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{G}{U}",
 			"type": "Artifact — Vehicle",
-			"collector_number": "267",
+			"collector_number": "269",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/275.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/274.png"
 			}
 		},
 		{
@@ -2765,19 +2755,19 @@
 			"rarity": "special",
 			"mana_cost": "{W}{B}",
 			"type": "Legendary Creature — Candy Advisor",
-			"collector_number": "257",
+			"collector_number": "259",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/276.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/275.png"
 			}
 		},
 		{
 			"name": "The Farm, Unwreckable",
 			"rarity": "special",
-			"mana_cost": "{5}{R}{G}",
+			"mana_cost": "{3}{R}{G}",
 			"type": "Legendary Creature — Giant Warrior",
-			"collector_number": "252",
+			"collector_number": "254",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/277.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/276.png"
 			}
 		},
 		{
@@ -2785,9 +2775,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}{R}",
 			"type": "Enchantment",
-			"collector_number": "259",
+			"collector_number": "261",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/278.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/277.png"
 			}
 		},
 		{
@@ -2795,9 +2785,9 @@
 			"rarity": "special",
 			"mana_cost": "{B}{G}",
 			"type": "Legendary Artifact",
-			"collector_number": "263",
+			"collector_number": "265",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/279.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/278.png"
 			}
 		},
 		{
@@ -2805,9 +2795,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{W}{U}",
 			"type": "Legendary Creature — Candy Scientist Noble",
-			"collector_number": "245",
+			"collector_number": "247",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/280.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/279.png"
 			}
 		},
 		{
@@ -2815,9 +2805,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B}{B}",
 			"type": "Legendary Creature — Rogue",
-			"collector_number": "124",
+			"collector_number": "123",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/281.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/280.png"
 			}
 		},
 		{
@@ -2825,9 +2815,9 @@
 			"rarity": "special",
 			"mana_cost": "{B}",
 			"type": "Creature — Insect Skeleton",
-			"collector_number": "102",
+			"collector_number": "101",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/282.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/281.png"
 			}
 		},
 		{
@@ -2837,7 +2827,7 @@
 			"type": "",
 			"collector_number": "1",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/283.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/282.png"
 			}
 		},
 		{
@@ -2845,9 +2835,9 @@
 			"rarity": "special",
 			"mana_cost": "{5}{B}{B}",
 			"type": "Sorcery",
-			"collector_number": "118",
+			"collector_number": "117",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/284.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/283.png"
 			}
 		},
 		{
@@ -2855,19 +2845,19 @@
 			"rarity": "special",
 			"mana_cost": "{X}{B}{B}",
 			"type": "Sorcery",
-			"collector_number": "135",
+			"collector_number": "134",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/285.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/284.png"
 			}
 		},
 		{
 			"name": "Mystic Virus",
 			"rarity": "special",
-			"mana_cost": "{1}{G}{U}",
+			"mana_cost": "{G}{U}{U}",
 			"type": "Artifact",
-			"collector_number": "269",
+			"collector_number": "271",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/286.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/285.png"
 			}
 		},
 		{
@@ -2875,9 +2865,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{W}{W}",
 			"type": "Artifact Creature — Robot",
-			"collector_number": "15",
+			"collector_number": "14",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/287.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/286.png"
 			}
 		},
 		{
@@ -2885,19 +2875,19 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B}",
 			"type": "Enchantment",
-			"collector_number": "103",
+			"collector_number": "102",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/288.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/287.png"
 			}
 		},
 		{
 			"name": "Risky Scrounging",
 			"rarity": "special",
-			"mana_cost": "{2}{G}",
+			"mana_cost": "{1}{G}",
 			"type": "Sorcery",
-			"collector_number": "225",
+			"collector_number": "227",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/289.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/288.png"
 			}
 		},
 		{
@@ -2905,9 +2895,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{G}",
 			"type": "Legendary Creature — Boar",
-			"collector_number": "219",
+			"collector_number": "221",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/290.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/289.png"
 			}
 		},
 		{
@@ -2915,9 +2905,9 @@
 			"rarity": "special",
 			"mana_cost": "{4}",
 			"type": "Legendary Artifact Creature — Golem Noble",
-			"collector_number": "310",
+			"collector_number": "311",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/291.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/290.png"
 			}
 		},
 		{
@@ -2925,9 +2915,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land",
-			"collector_number": "347",
+			"collector_number": "348",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/292.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/291.png"
 			}
 		},
 		{
@@ -2935,9 +2925,9 @@
 			"rarity": "special",
 			"mana_cost": "{R/W}",
 			"type": "Creature — Knight",
-			"collector_number": "294",
+			"collector_number": "296",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/293.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/292.png"
 			}
 		},
 		{
@@ -2945,9 +2935,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U/B}{U/B}",
 			"type": "Creature — Horror",
-			"collector_number": "276",
+			"collector_number": "278",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/294.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/293.png"
 			}
 		},
 		{
@@ -2955,9 +2945,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}{R}",
 			"type": "Creature — Elemental Wolf",
-			"collector_number": "157",
+			"collector_number": "156",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/295.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/294.png"
 			}
 		},
 		{
@@ -2965,9 +2955,9 @@
 			"rarity": "special",
 			"mana_cost": "{G}{G}",
 			"type": "Instant",
-			"collector_number": "223",
+			"collector_number": "225",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/296.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/295.png"
 			}
 		},
 		{
@@ -2975,9 +2965,9 @@
 			"rarity": "special",
 			"mana_cost": "{B}",
 			"type": "Sorcery",
-			"collector_number": "129",
+			"collector_number": "128",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/297.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/296.png"
 			}
 		},
 		{
@@ -2985,9 +2975,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{U}{U}",
 			"type": "Sorcery",
-			"collector_number": "99",
+			"collector_number": "98",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/298.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/297.png"
 			}
 		},
 		{
@@ -2995,9 +2985,9 @@
 			"rarity": "special",
 			"mana_cost": "{U/R}{U/R}",
 			"type": "Sorcery",
-			"collector_number": "289",
+			"collector_number": "291",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/299.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/298.png"
 			}
 		},
 		{
@@ -3007,7 +2997,7 @@
 			"type": "Instant",
 			"collector_number": "158",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/300.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/299.png"
 			}
 		},
 		{
@@ -3015,9 +3005,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{W/B}{W/B}",
 			"type": "Sorcery",
-			"collector_number": "285",
+			"collector_number": "287",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/301.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/300.png"
 			}
 		},
 		{
@@ -3025,9 +3015,9 @@
 			"rarity": "special",
 			"mana_cost": "{15}",
 			"type": "Legendary Creature — Avatar God",
-			"collector_number": "3",
+			"collector_number": "2",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/302.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/301.png"
 			}
 		},
 		{
@@ -3035,9 +3025,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{U}{B}",
 			"type": "Creature — Worm",
-			"collector_number": "248",
+			"collector_number": "250",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/303.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/302.png"
 			}
 		},
 		{
@@ -3047,7 +3037,7 @@
 			"type": "Creature — Wizard",
 			"collector_number": "197",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/304.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/303.png"
 			}
 		},
 		{
@@ -3055,9 +3045,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{W}{W}",
 			"type": "Enchantment",
-			"collector_number": "41",
+			"collector_number": "40",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/305.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/304.png"
 			}
 		},
 		{
@@ -3065,9 +3055,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}",
 			"type": "Artifact — Clue",
-			"collector_number": "299",
+			"collector_number": "301",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/306.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/305.png"
 			}
 		},
 		{
@@ -3075,9 +3065,9 @@
 			"rarity": "special",
 			"mana_cost": "{W/U}{W/U}",
 			"type": "Legendary Artifact — Candy",
-			"collector_number": "274",
+			"collector_number": "276",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/307.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/306.png"
 			}
 		},
 		{
@@ -3085,9 +3075,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{U}",
 			"type": "Instant",
-			"collector_number": "59",
+			"collector_number": "58",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/308.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/307.png"
 			}
 		},
 		{
@@ -3095,9 +3085,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{B}",
 			"type": "Legendary Creature — Candy Rogue",
-			"collector_number": "105",
+			"collector_number": "104",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/309.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/308.png"
 			}
 		},
 		{
@@ -3105,9 +3095,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{B}{B}",
 			"type": "Legendary Creature — Human Scientist",
-			"collector_number": "111",
+			"collector_number": "110",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/310.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/309.png"
 			}
 		},
 		{
@@ -3115,9 +3105,9 @@
 			"rarity": "special",
 			"mana_cost": "{B}",
 			"type": "Legendary Creature — Candy Rogue",
-			"collector_number": "134",
+			"collector_number": "133",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/311.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/310.png"
 			}
 		},
 		{
@@ -3125,9 +3115,9 @@
 			"rarity": "special",
 			"mana_cost": "{W}",
 			"type": "Enchantment",
-			"collector_number": "48",
+			"collector_number": "47",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/312.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/311.png"
 			}
 		},
 		{
@@ -3135,9 +3125,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{W}",
 			"type": "Artifact Creature — Golem Advisor",
-			"collector_number": "27",
+			"collector_number": "26",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/313.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/312.png"
 			}
 		},
 		{
@@ -3145,26 +3135,9 @@
 			"rarity": "special",
 			"mana_cost": "{4}{U}",
 			"type": "Creature — Lard",
-			"collector_number": "54",
+			"collector_number": "53",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/314.png"
-			}
-		},
-		{
-			"name": "Bureaucratic Burg",
-			"rarity": "special",
-			"mana_cost": "{1}{U}",
-			"type": "Creature",
-			"collector_number": "55",
-			"back": {
-				"name": "",
-				"type": "",
-				"image_uris": {
-					"en": "https://capitalich.github.io/sets/ATC-files/img/315_back.png"
-				}
-			},
-			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/315_front.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/313.png"
 			}
 		},
 		{
@@ -3172,36 +3145,19 @@
 			"rarity": "special",
 			"mana_cost": "{3}{U}",
 			"type": "Creature — Cat Beast",
-			"collector_number": "60",
+			"collector_number": "59",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/317.png"
-			}
-		},
-		{
-			"name": "Root Beer Guy",
-			"rarity": "special",
-			"mana_cost": "{W}",
-			"type": "Legendary Creature — Candy Detective",
-			"collector_number": "39",
-			"back": {
-				"name": "",
-				"type": "",
-				"image_uris": {
-					"en": "https://capitalich.github.io/sets/ATC-files/img/318_back.png"
-				}
-			},
-			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/318_front.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/314.png"
 			}
 		},
 		{
 			"name": "The Lich",
 			"rarity": "special",
-			"mana_cost": "{3}{B}{B}",
+			"mana_cost": "{B}{B}{B}",
 			"type": "Legendary Planeswalker — Lich",
-			"collector_number": "125",
+			"collector_number": "124",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/320.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/315.png"
 			}
 		},
 		{
@@ -3209,9 +3165,9 @@
 			"rarity": "special",
 			"mana_cost": "{4}{R}",
 			"type": "Creature — Elemental Boar",
-			"collector_number": "189",
+			"collector_number": "190",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/321.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/316.png"
 			}
 		},
 		{
@@ -3219,9 +3175,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{B}",
 			"type": "Creature — Dryad Warlock",
-			"collector_number": "116",
+			"collector_number": "115",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/322.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/317.png"
 			}
 		},
 		{
@@ -3229,9 +3185,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{G}{G}",
 			"type": "Legendary Creature — Snake Avatar",
-			"collector_number": "218",
+			"collector_number": "220",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/323.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/318.png"
 			}
 		},
 		{
@@ -3239,9 +3195,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Minotaur Warrior",
-			"collector_number": "178",
+			"collector_number": "179",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/324.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/319.png"
 			}
 		},
 		{
@@ -3249,9 +3205,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Wizard",
-			"collector_number": "78",
+			"collector_number": "77",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/325.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/320.png"
 			}
 		},
 		{
@@ -3259,9 +3215,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}{U}",
 			"type": "Creature — Octopus",
-			"collector_number": "77",
+			"collector_number": "76",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/326.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/321.png"
 			}
 		},
 		{
@@ -3269,9 +3225,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Legendary Creature — Wizard",
-			"collector_number": "67",
+			"collector_number": "66",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/327.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/322.png"
 			}
 		},
 		{
@@ -3279,9 +3235,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Lizard",
-			"collector_number": "186",
+			"collector_number": "187",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/328.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/323.png"
 			}
 		},
 		{
@@ -3289,9 +3245,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}{W}",
 			"type": "Creature — Candy Soldier",
-			"collector_number": "6",
+			"collector_number": "5",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/329.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/324.png"
 			}
 		},
 		{
@@ -3299,9 +3255,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{W}",
 			"type": "Legendary Creature — Rabbit Scout",
-			"collector_number": "53",
+			"collector_number": "52",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/330.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/325.png"
 			}
 		},
 		{
@@ -3309,9 +3265,9 @@
 			"rarity": "special",
 			"mana_cost": "{5}{W}",
 			"type": "Creature — Bird",
-			"collector_number": "8",
+			"collector_number": "7",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/331.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/326.png"
 			}
 		},
 		{
@@ -3319,26 +3275,19 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Elemental",
-			"collector_number": "63",
+			"collector_number": "62",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/332.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/327.png"
 			}
 		},
 		{
-			"name": "Finn Sword",
+			"name": "Fern, Mossy Mirror",
 			"rarity": "special",
-			"mana_cost": "{1}",
-			"type": "Legendary Artifact — Equipment",
-			"collector_number": "303",
-			"back": {
-				"name": "",
-				"type": "",
-				"image_uris": {
-					"en": "https://capitalich.github.io/sets/ATC-files/img/333_back.png"
-				}
-			},
+			"mana_cost": "{5}{G}{G}",
+			"type": "Legendary Creature — Plant Hero",
+			"collector_number": "209",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/333_front.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/328.png"
 			}
 		},
 		{
@@ -3348,24 +3297,7 @@
 			"type": "Creature — Berserker",
 			"collector_number": "159",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/335.png"
-			}
-		},
-		{
-			"name": "Inquisitive Whywolf",
-			"rarity": "special",
-			"mana_cost": "{2}{G}",
-			"type": "Creature — Whywolf",
-			"collector_number": "217",
-			"back": {
-				"name": "",
-				"type": "",
-				"image_uris": {
-					"en": "https://capitalich.github.io/sets/ATC-files/img/336_back.png"
-				}
-			},
-			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/336_front.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/329.png"
 			}
 		},
 		{
@@ -3373,9 +3305,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R/W}{R/W}",
 			"type": "Legendary Creature — Human Hero",
-			"collector_number": "293",
+			"collector_number": "295",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/338.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/330.png"
 			}
 		},
 		{
@@ -3383,13 +3315,93 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land — Kingdom",
-			"collector_number": "358",
+			"collector_number": "359",
+			"image_uris": {
+				"en": "https://capitalich.github.io/sets/ATC-files/img/331.png"
+			}
+		},
+		{
+			"name": "Castle Lemongrab",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Legendary Land — Kingdom",
+			"collector_number": "321",
+			"image_uris": {
+				"en": "https://capitalich.github.io/sets/ATC-files/img/332.png"
+			}
+		},
+		{
+			"name": "Beautopia",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Legendary Land — Kingdom",
+			"collector_number": "315",
+			"image_uris": {
+				"en": "https://capitalich.github.io/sets/ATC-files/img/333.png"
+			}
+		},
+		{
+			"name": "Slime Kingdom",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Legendary Land — Kingdom",
+			"collector_number": "352",
+			"image_uris": {
+				"en": "https://capitalich.github.io/sets/ATC-files/img/334.png"
+			}
+		},
+		{
+			"name": "Death, Soul Gardener",
+			"rarity": "special",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Legendary Creature — Specter Avatar",
+			"collector_number": "107",
+			"image_uris": {
+				"en": "https://capitalich.github.io/sets/ATC-files/img/335.png"
+			}
+		},
+		{
+			"name": "Wizard City",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Legendary Land — Kingdom",
+			"collector_number": "361",
+			"image_uris": {
+				"en": "https://capitalich.github.io/sets/ATC-files/img/336.png"
+			}
+		},
+		{
+			"name": "Fire Kingdom",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Legendary Land — Kingdom",
+			"collector_number": "329",
+			"image_uris": {
+				"en": "https://capitalich.github.io/sets/ATC-files/img/337.png"
+			}
+		},
+		{
+			"name": "Gumbaldia",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Legendary Land — Kingdom",
+			"collector_number": "335",
+			"image_uris": {
+				"en": "https://capitalich.github.io/sets/ATC-files/img/338.png"
+			}
+		},
+		{
+			"name": "Glass Kingdom",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Legendary Land — Kingdom",
+			"collector_number": "332",
 			"image_uris": {
 				"en": "https://capitalich.github.io/sets/ATC-files/img/339.png"
 			}
 		},
 		{
-			"name": "Castle Lemongrab",
+			"name": "Candy Kingdom",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land — Kingdom",
@@ -3399,93 +3411,13 @@
 			}
 		},
 		{
-			"name": "Beautopia",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Legendary Land — Kingdom",
-			"collector_number": "314",
-			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/341.png"
-			}
-		},
-		{
-			"name": "Slime Kingdom",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Legendary Land — Kingdom",
-			"collector_number": "351",
-			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/342.png"
-			}
-		},
-		{
-			"name": "Death, Soul Gardener",
-			"rarity": "special",
-			"mana_cost": "{2}{B}{B}",
-			"type": "Legendary Creature — Specter Avatar",
-			"collector_number": "108",
-			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/343.png"
-			}
-		},
-		{
-			"name": "Wizard City",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Legendary Land — Kingdom",
-			"collector_number": "360",
-			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/344.png"
-			}
-		},
-		{
-			"name": "Fire Kingdom",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Legendary Land — Kingdom",
-			"collector_number": "328",
-			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/345.png"
-			}
-		},
-		{
-			"name": "Gumbaldia",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Legendary Land — Kingdom",
-			"collector_number": "334",
-			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/346.png"
-			}
-		},
-		{
-			"name": "Glass Kingdom",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Legendary Land — Kingdom",
-			"collector_number": "331",
-			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/347.png"
-			}
-		},
-		{
-			"name": "Candy Kingdom",
+			"name": "Breakfast Kingdom",
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land — Kingdom",
 			"collector_number": "319",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/348.png"
-			}
-		},
-		{
-			"name": "Breakfast Kingdom",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Legendary Land — Kingdom",
-			"collector_number": "318",
-			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/349.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/341.png"
 			}
 		},
 		{
@@ -3493,9 +3425,9 @@
 			"rarity": "special",
 			"mana_cost": "{4}{R}{R}",
 			"type": "Creature — Dragon",
-			"collector_number": "172",
+			"collector_number": "173",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/350.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/342.png"
 			}
 		},
 		{
@@ -3503,36 +3435,19 @@
 			"rarity": "special",
 			"mana_cost": "{2}{W}",
 			"type": "Legendary Artifact Creature — Candy Knight",
-			"collector_number": "50",
+			"collector_number": "49",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/351.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/343.png"
 			}
 		},
 		{
 			"name": "Entropic Amalgam",
 			"rarity": "special",
-			"mana_cost": "{6}{C}{C}",
+			"mana_cost": "{6}{B}{G}",
 			"type": "Creature — Horror",
-			"collector_number": "2",
+			"collector_number": "264",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/352.png"
-			}
-		},
-		{
-			"name": "Breezy, Reluctant Heir",
-			"rarity": "special",
-			"mana_cost": "{1}{W}",
-			"type": "Legendary Creature — Insect",
-			"collector_number": "10",
-			"back": {
-				"name": "",
-				"type": "",
-				"image_uris": {
-					"en": "https://capitalich.github.io/sets/ATC-files/img/353_back.png"
-				}
-			},
-			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/353_front.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/344.png"
 			}
 		},
 		{
@@ -3540,19 +3455,19 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Elemental",
-			"collector_number": "171",
+			"collector_number": "172",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/355.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/345.png"
 			}
 		},
 		{
 			"name": "Slime Princess",
 			"rarity": "special",
-			"mana_cost": "{1}{G}{G}",
+			"mana_cost": "{2}{G}",
 			"type": "Legendary Creature — Ooze Noble",
-			"collector_number": "230",
+			"collector_number": "232",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/356.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/346.png"
 			}
 		},
 		{
@@ -3560,9 +3475,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}{G}{W}",
 			"type": "Legendary Creature — Noble",
-			"collector_number": "255",
+			"collector_number": "257",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/357.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/347.png"
 			}
 		},
 		{
@@ -3570,9 +3485,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Clown Cleric",
-			"collector_number": "14",
+			"collector_number": "13",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/358.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/348.png"
 			}
 		},
 		{
@@ -3580,9 +3495,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Legendary Planeswalker — Simon",
-			"collector_number": "92",
+			"collector_number": "91",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/359.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/349.png"
 			}
 		},
 		{
@@ -3590,9 +3505,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{G}",
 			"type": "Creature — Zombie",
-			"collector_number": "228",
+			"collector_number": "230",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/360.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/350.png"
 			}
 		},
 		{
@@ -3600,9 +3515,9 @@
 			"rarity": "special",
 			"mana_cost": "{5}{B}{B}",
 			"type": "Creature — Crab Demon",
-			"collector_number": "106",
+			"collector_number": "105",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/361.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/351.png"
 			}
 		},
 		{
@@ -3610,9 +3525,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{B}",
 			"type": "Creature — Faerie Rogue",
-			"collector_number": "121",
+			"collector_number": "120",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/362.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/352.png"
 			}
 		},
 		{
@@ -3622,34 +3537,17 @@
 			"type": "Legendary Creature — Elemental Noble",
 			"collector_number": "163",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/363.png"
-			}
-		},
-		{
-			"name": "Cinnamon Bun, Half Baked",
-			"rarity": "special",
-			"mana_cost": "{W}",
-			"type": "Legendary Creature — Candy Citizen",
-			"collector_number": "13",
-			"back": {
-				"name": "",
-				"type": "",
-				"image_uris": {
-					"en": "https://capitalich.github.io/sets/ATC-files/img/364_back.png"
-				}
-			},
-			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/364_front.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/353.png"
 			}
 		},
 		{
 			"name": "Scarab, God Auditor",
 			"rarity": "special",
-			"mana_cost": "{2}{W}{W}",
+			"mana_cost": "{1}{W}{W}",
 			"type": "Legendary Planeswalker — Scarab",
-			"collector_number": "42",
+			"collector_number": "41",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/366.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/354.png"
 			}
 		},
 		{
@@ -3657,19 +3555,19 @@
 			"rarity": "special",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Ape",
-			"collector_number": "170",
+			"collector_number": "171",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/367.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/355.png"
 			}
 		},
 		{
 			"name": "Fionna Campbell",
 			"rarity": "special",
-			"mana_cost": "{2}{G}{G}",
+			"mana_cost": "{2}{G}",
 			"type": "Legendary Planeswalker — Fiona",
-			"collector_number": "208",
+			"collector_number": "210",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/368.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/356.png"
 			}
 		},
 		{
@@ -3677,9 +3575,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{G}",
 			"type": "Creature — Plant Soldier",
-			"collector_number": "203",
+			"collector_number": "204",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/369.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/357.png"
 			}
 		},
 		{
@@ -3687,9 +3585,9 @@
 			"rarity": "special",
 			"mana_cost": "{R}{R}{R}",
 			"type": "Legendary Planeswalker — Abraham",
-			"collector_number": "150",
+			"collector_number": "149",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/370.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/358.png"
 			}
 		},
 		{
@@ -3697,9 +3595,9 @@
 			"rarity": "special",
 			"mana_cost": "{R}",
 			"type": "Legendary Creature — Dog Rogue",
-			"collector_number": "173",
+			"collector_number": "174",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/371.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/359.png"
 			}
 		},
 		{
@@ -3707,9 +3605,9 @@
 			"rarity": "special",
 			"mana_cost": "{4}{G/U}",
 			"type": "Legendary Creature — Dog Shaman",
-			"collector_number": "295",
+			"collector_number": "297",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/372.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/360.png"
 			}
 		},
 		{
@@ -3717,9 +3615,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}{G}{G}",
 			"type": "Legendary Creature — Warrior Noble",
-			"collector_number": "220",
+			"collector_number": "222",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/373.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/361.png"
 			}
 		},
 		{
@@ -3727,9 +3625,9 @@
 			"rarity": "special",
 			"mana_cost": "{G/W}{G/W}",
 			"type": "Creature — Plant",
-			"collector_number": "283",
+			"collector_number": "285",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/374.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/362.png"
 			}
 		},
 		{
@@ -3737,9 +3635,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}{W}",
 			"type": "Creature — Alien Insect",
-			"collector_number": "46",
+			"collector_number": "45",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/375.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/363.png"
 			}
 		},
 		{
@@ -3749,7 +3647,7 @@
 			"type": "Token Creature — Bear",
 			"collector_number": "22",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/376.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/364.png"
 			}
 		},
 		{
@@ -3757,9 +3655,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Basic Land — Wastes",
-			"collector_number": "44",
+			"collector_number": "43",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/377.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/365.png"
 			}
 		},
 		{
@@ -3769,7 +3667,7 @@
 			"type": "Token Creature — Goblin",
 			"collector_number": "18",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/378.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/366.png"
 			}
 		},
 		{
@@ -3779,7 +3677,7 @@
 			"type": "Token Creature — Vampire",
 			"collector_number": "15",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/379.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/367.png"
 			}
 		},
 		{
@@ -3789,7 +3687,7 @@
 			"type": "Token Creature — Bird Army",
 			"collector_number": "13",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/380.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/368.png"
 			}
 		},
 		{
@@ -3799,7 +3697,7 @@
 			"type": "Token Creature — Wizard",
 			"collector_number": "19",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/381.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/369.png"
 			}
 		},
 		{
@@ -3807,19 +3705,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact Creature — Robot",
-			"collector_number": "38",
+			"collector_number": "37",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/382.png"
-			}
-		},
-		{
-			"name": "Coyote Mutant",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Token Creature — Coyote Mutant",
-			"collector_number": "24",
-			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/383.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/370.png"
 			}
 		},
 		{
@@ -3829,7 +3717,7 @@
 			"type": "Creature — Spirit",
 			"collector_number": "4",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/384.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/371.png"
 			}
 		},
 		{
@@ -3839,7 +3727,7 @@
 			"type": "Token Creature — Elemental",
 			"collector_number": "17",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/385.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/372.png"
 			}
 		},
 		{
@@ -3847,9 +3735,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Food",
-			"collector_number": "37",
+			"collector_number": "36",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/386.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/373.png"
 			}
 		},
 		{
@@ -3859,7 +3747,7 @@
 			"type": "Token Enchantment — Aura",
 			"collector_number": "8",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/387.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/374.png"
 			}
 		},
 		{
@@ -3867,9 +3755,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Equipment",
-			"collector_number": "36",
+			"collector_number": "35",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/388.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/375.png"
 			}
 		},
 		{
@@ -3877,19 +3765,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Clue",
-			"collector_number": "33",
+			"collector_number": "28",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/389.png"
-			}
-		},
-		{
-			"name": "Clue",
-			"rarity": "special",
-			"mana_cost": "",
-			"type": "Token Artifact — Clue",
-			"collector_number": "32",
-			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/390.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/376.png"
 			}
 		},
 		{
@@ -3899,7 +3777,7 @@
 			"type": "Token Artifact — Clue",
 			"collector_number": "31",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/391.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/377.png"
 			}
 		},
 		{
@@ -3909,7 +3787,7 @@
 			"type": "Token Artifact — Clue",
 			"collector_number": "30",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/392.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/378.png"
 			}
 		},
 		{
@@ -3919,7 +3797,17 @@
 			"type": "Token Artifact — Clue",
 			"collector_number": "29",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/393.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/379.png"
+			}
+		},
+		{
+			"name": "Clue",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Token Artifact — Clue",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://capitalich.github.io/sets/ATC-files/img/380.png"
 			}
 		},
 		{
@@ -3929,7 +3817,7 @@
 			"type": "Token Artifact — Treasure",
 			"collector_number": "42",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/394.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/381.png"
 			}
 		},
 		{
@@ -3939,7 +3827,7 @@
 			"type": "Token Artifact — Treasure",
 			"collector_number": "41",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/395.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/382.png"
 			}
 		},
 		{
@@ -3949,7 +3837,7 @@
 			"type": "Token Artifact — Treasure",
 			"collector_number": "40",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/396.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/383.png"
 			}
 		},
 		{
@@ -3959,7 +3847,7 @@
 			"type": "Token Artifact — Treasure",
 			"collector_number": "39",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/397.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/384.png"
 			}
 		},
 		{
@@ -3967,9 +3855,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Artifact — Treasure",
-			"collector_number": "43",
+			"collector_number": "38",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/398.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/385.png"
 			}
 		},
 		{
@@ -3979,7 +3867,7 @@
 			"type": "Token Enchantment — Music",
 			"collector_number": "3",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/399.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/386.png"
 			}
 		},
 		{
@@ -3987,9 +3875,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Detective",
-			"collector_number": "28",
+			"collector_number": "27",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/400.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/387.png"
 			}
 		},
 		{
@@ -3997,9 +3885,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Spider",
-			"collector_number": "26",
+			"collector_number": "25",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/401.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/388.png"
 			}
 		},
 		{
@@ -4009,7 +3897,7 @@
 			"type": "",
 			"collector_number": "1",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/402.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/389.png"
 			}
 		},
 		{
@@ -4017,9 +3905,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Basic Land — Wastes",
-			"collector_number": "45",
+			"collector_number": "44",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/403.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/390.png"
 			}
 		},
 		{
@@ -4027,9 +3915,9 @@
 			"rarity": "special",
 			"mana_cost": "{R}{W}",
 			"type": "Legendary Creature — Horse Performer",
-			"collector_number": "265",
+			"collector_number": "267",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/404.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/391.png"
 			}
 		},
 		{
@@ -4037,16 +3925,16 @@
 			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Enchantment",
-			"collector_number": "19",
+			"collector_number": "18",
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://capitalich.github.io/sets/ATC-files/img/405_back.png"
+					"en": "https://capitalich.github.io/sets/ATC-files/img/392_back.png"
 				}
 			},
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/405_front.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/392_front.png"
 			}
 		},
 		{
@@ -4054,9 +3942,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Creature — Varmint",
-			"collector_number": "27",
+			"collector_number": "26",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/407.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/394.png"
 			}
 		},
 		{
@@ -4064,9 +3952,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Legendary Creature — Dog Advisor",
-			"collector_number": "30",
+			"collector_number": "29",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/408.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/395.png"
 			}
 		},
 		{
@@ -4076,7 +3964,7 @@
 			"type": "Instant",
 			"collector_number": "9",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/409.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/396.png"
 			}
 		},
 		{
@@ -4086,7 +3974,7 @@
 			"type": "Artifact Creature — Golem Assassin",
 			"collector_number": "14",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/410.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/397.png"
 			}
 		},
 		{
@@ -4096,7 +3984,7 @@
 			"type": "Legendary Enchantment",
 			"collector_number": "12",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/411.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/398.png"
 			}
 		},
 		{
@@ -4106,7 +3994,7 @@
 			"type": "Legendary Enchantment",
 			"collector_number": "11",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/412.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/399.png"
 			}
 		},
 		{
@@ -4116,7 +4004,7 @@
 			"type": "Sorcery",
 			"collector_number": "20",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/413.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/400.png"
 			}
 		},
 		{
@@ -4126,7 +4014,7 @@
 			"type": "",
 			"collector_number": "2",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/414.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/401.png"
 			}
 		},
 		{
@@ -4134,9 +4022,9 @@
 			"rarity": "special",
 			"mana_cost": "{3}{U}",
 			"type": "Enchantment — Saga",
-			"collector_number": "82",
+			"collector_number": "81",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/415.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/402.png"
 			}
 		},
 		{
@@ -4146,7 +4034,7 @@
 			"type": "Token Creature — Zombie",
 			"collector_number": "16",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/416.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/403.png"
 			}
 		},
 		{
@@ -4156,7 +4044,7 @@
 			"type": "Token Artifact Creature — Candy Giant",
 			"collector_number": "10",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/417.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/404.png"
 			}
 		},
 		{
@@ -4164,19 +4052,19 @@
 			"rarity": "special",
 			"mana_cost": "{1}",
 			"type": "Artifact — Clue",
-			"collector_number": "34",
+			"collector_number": "33",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/418.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/405.png"
 			}
 		},
 		{
 			"name": "Prismo, The Wishmaster",
 			"rarity": "special",
-			"mana_cost": "{X}{3}",
+			"mana_cost": "{X}{2}",
 			"type": "Legendary Planeswalker — Prismo",
-			"collector_number": "5",
+			"collector_number": "4",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/419.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/406.png"
 			}
 		},
 		{
@@ -4186,7 +4074,7 @@
 			"type": "Token Creature — Candy Soldier",
 			"collector_number": "7",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/420.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/407.png"
 			}
 		},
 		{
@@ -4196,7 +4084,7 @@
 			"type": "Token Creature — Candy Citizen",
 			"collector_number": "6",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/421.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/408.png"
 			}
 		},
 		{
@@ -4206,7 +4094,7 @@
 			"type": "Sorcery",
 			"collector_number": "21",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/422.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/409.png"
 			}
 		},
 		{
@@ -4216,7 +4104,7 @@
 			"type": "",
 			"collector_number": "5",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/423.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/410.png"
 			}
 		},
 		{
@@ -4224,9 +4112,9 @@
 			"rarity": "special",
 			"mana_cost": "{G}",
 			"type": "Creature — Alien Elf",
-			"collector_number": "25",
+			"collector_number": "24",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/424.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/411.png"
 			}
 		},
 		{
@@ -4234,9 +4122,9 @@
 			"rarity": "special",
 			"mana_cost": "{1}",
 			"type": "Artifact — Clue",
-			"collector_number": "35",
+			"collector_number": "34",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/425.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/412.png"
 			}
 		},
 		{
@@ -4246,7 +4134,7 @@
 			"type": "Token Legendary Creature — Cat",
 			"collector_number": "23",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/426.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/413.png"
 			}
 		},
 		{
@@ -4254,9 +4142,9 @@
 			"rarity": "special",
 			"mana_cost": "{U}",
 			"type": "Enchantment Creature — Insect",
-			"collector_number": "66",
+			"collector_number": "65",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/427.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/414.png"
 			}
 		},
 		{
@@ -4264,9 +4152,79 @@
 			"rarity": "special",
 			"mana_cost": "{1}{G}",
 			"type": "Legendary Creature — Human",
-			"collector_number": "207",
+			"collector_number": "208",
 			"image_uris": {
-				"en": "https://capitalich.github.io/sets/ATC-files/img/428.png"
+				"en": "https://capitalich.github.io/sets/ATC-files/img/415.png"
+			}
+		},
+		{
+			"name": "Cinnamon Bun, Half Baked",
+			"rarity": "special",
+			"mana_cost": "{W}",
+			"type": "Legendary Creature — Candy Citizen",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://capitalich.github.io/sets/ATC-files/img/416.png"
+			}
+		},
+		{
+			"name": "Inquisitive Whywolf",
+			"rarity": "special",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Whywolf",
+			"collector_number": "219",
+			"image_uris": {
+				"en": "https://capitalich.github.io/sets/ATC-files/img/417.png"
+			}
+		},
+		{
+			"name": "Breezy, Reluctant Heir",
+			"rarity": "special",
+			"mana_cost": "{1}{W}",
+			"type": "Legendary Creature — Insect Noble",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://capitalich.github.io/sets/ATC-files/img/418.png"
+			}
+		},
+		{
+			"name": "Root Beer Guy",
+			"rarity": "special",
+			"mana_cost": "{W}",
+			"type": "Legendary Creature — Candy Detective",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://capitalich.github.io/sets/ATC-files/img/419.png"
+			}
+		},
+		{
+			"name": "Romantic Rendezvous",
+			"rarity": "special",
+			"mana_cost": "{1}{R}",
+			"type": "Sorcery",
+			"collector_number": "183",
+			"image_uris": {
+				"en": "https://capitalich.github.io/sets/ATC-files/img/420.png"
+			}
+		},
+		{
+			"name": "Bureaucratic Burg",
+			"rarity": "special",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Zombie",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://capitalich.github.io/sets/ATC-files/img/421.png"
+			}
+		},
+		{
+			"name": "Flametongue Newt in Boots",
+			"rarity": "special",
+			"mana_cost": "{6}{R}",
+			"type": "Creature — Salamander",
+			"collector_number": "165",
+			"image_uris": {
+				"en": "https://capitalich.github.io/sets/ATC-files/img/422.png"
 			}
 		}
 	]
@@ -4315,7 +4273,7 @@
 	1 Lich's Whisper
 	1 Toothy Sword
 	1 Vacant Valley
-	1 Volcanic Vision
+	1 Fiery Imagination
 	1 Wizard City Po-Po
 	1 Shady Lagoon
 	1 Clearcut Patch
@@ -4411,7 +4369,6 @@
 	1 Blaze of Rage
 	1 Strangle
 	1 Psychic Stalemate
-	1 Sabotage
 	1 Duke of Nuts
 	1 Breakfast in Bed
 	1 Betty Grof, Magic Woman
@@ -4570,9 +4527,7 @@
 	1 Stasis Talismen
 	1 Haughty Glassware
 	1 Angler Lard
-	1 Bureaucratic Burg
 	1 Conjecture Beast
-	1 Root Beer Guy
 	1 The Lich
 	1 Thunder Boar
 	1 Fruit Witch
@@ -4586,9 +4541,8 @@
 	1 Y5, Formerly Y4
 	1 Bird Squadron
 	1 Evil Ocean
-	1 Finn Sword
+	1 Fern, Mossy Mirror
 	1 Firecrown Berserker
-	1 Inquisitive Whywolf
 	1 Finn, the Human
 	1 Wildberry Kingdom
 	1 Castle Lemongrab
@@ -4604,7 +4558,6 @@
 	1 Itchy-Butt Dragon
 	1 Syr Rattleballs
 	1 Entropic Amalgam
-	1 Breezy, Reluctant Heir
 	1 Honey Man
 	1 Slime Princess
 	1 Breakfast Princess
@@ -4614,7 +4567,6 @@
 	1 Crab Demon
 	1 Hateful Faeries
 	1 Flame Princess
-	1 Cinnamon Bun, Half Baked
 	1 Scarab, God Auditor
 	1 Hair Ape
 	1 Fionna Campbell
@@ -4632,3 +4584,10 @@
 	1 Prismo, The Wishmaster
 	1 Ghost Fly
 	1 Elise, Ailing Mother
+	1 Cinnamon Bun, Half Baked
+	1 Inquisitive Whywolf
+	1 Breezy, Reluctant Heir
+	1 Root Beer Guy
+	1 Romantic Rendezvous
+	1 Bureaucratic Burg
+	1 Flametongue Newt in Boots

@@ -1,4 +1,804 @@
-﻿VERSION 75 CHANGELOG
+﻿VERSION 76 CHANGELOG
+====================
+
+Fiery Imagination added.
+Fern, Mossy Mirror added.
+Romantic Rendezvous added.
+Flametongue Newt in Boots added.
+
+Volcanic Vision removed.
+Sabotage removed.
+Finn Sword removed.
+Coyote Mutant removed.
+
+Bad Land Scavengers
+cost: {B}{G} => {1}{G}
+rules_text: Menace
+Each creature card in your graveyard has scavenge {X}{B}{G}, where X is that creature's power. [i](Exile a creature card from your graveyard and pay {X}{B}{G}. Put a number of +1/+1 counters equal to that card's power on target creature. Scavenge only as a sorcery.)[/i] => Each creature card in your graveyard has scavenge {X}{G}, where X is that creature's power. [i](Exile a creature card from your graveyard and pay {X}{G}. Put a number of +1/+1 counters equal to that card's power on target creature. Scavenge only as a sorcery.)[/i]
+
+Goo Skulls
+rules_text: When this creature enters, destroy target relic.
+Scavenge {2}{G}{G} [i]({2}{G}{G}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card's power on target creature. Scavenge only as a sorcery.)[/i] => Reach
+Scavenge {2}{G}{G} [i]({2}{G}{G}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card's power on target creature. Scavenge only as a sorcery.)[/i]
+pt: 2/1 => 2/3
+
+Oozer Infestation
+cost: {X}{X}{B} => {2}{B}{B}
+rules_text: Create X 2/2 black Zombie creature tokens.
+Flashback—{2}{B}{B}, Exile X creature cards from your graveyard. => Create two 2/2 black Zombie creature tokens. If the flashback cost was paid, create X 2/2 black Zombie creature tokens instead.
+Flashback—{2}{B}{B}, Exile X creature cards from your graveyard.
+
+Me-Mow, Second Class
+rules_text: Ninjutsu {2}{B}
+Deathtouch
+Whenever Me-Mow deals combat damage to a player, they get one poison counter, then put a bounty counter on target creature they control.
+Creatures with bounty counters on them get -1/-1 for each poison counter their controller has. => Sneak {2}{B}
+Deathtouch
+Whenever Me-Mow deals combat damage to a player, they get one poison counter, then put a bounty counter on target creature they control.
+Creatures with bounty counters on them get -1/-1 for each poison counter their controller has.
+
+Mama Jiggler
+rules_text: Jigglers you control get +1/+1.
+When this creature enters and at the beginning of your upkeep, create a 0/0 white Jiggler creature token. => Other Jigglers you control get +1/+1.
+When this creature enters and at the beginning of your upkeep, create two 0/0 white Jiggler creature tokens.
+pt: 3/3 => 4/4
+
+Reach Through Time
+cost: {U}{U} => {1}{U}
+rules_text: As an additional cost to cast this spell, sacrifice a relic. [i](Noncreature artifacts and enchantments are relics.)[/i]
+If a nontoken permanent was sacrificed, scry 5. 
+Draw two cards. => As an additional cost to cast this spell, sacrifice a relic. [i](Noncreature artifacts and enchantments are relics.)[/i]
+Surveil 2. If a nontoken permanent was sacrificed, surveil 4 instead.
+Draw two cards.
+
+Roughhousing
+cost: {2}{G}{G} => {3}{G}{G}
+rules_text: Creatures you control must be blocked this turn if able and can't be blocked by more than one creature. => Creatures you control get +2/+2, gain trample, must be blocked this turn if able, and can't be blocked by more than one creature until end of turn.
+
+Stuck Together
+type: Enchantment — Aura => Enchantment
+cost: {W} => {4}{W}
+rules_text: Enchant relic [i](Noncreature artifacts and enchantments are relics.)[/i]
+When this enchantment enters, exile target nonland permanent an opponent controls until this enchantment leaves the battlefield. => When this enchantment enters, exile up to two target nonland permanents an opponent controls until this enchantment leaves the battlefield.
+
+Lich's Whisper
+rules_text: Target opponent reveals their hand. You choose a nonland card from it. That player discards a card. Put up to one target card in exile into its owners graveyard. => Target opponent reveals their hand. You choose a nonland card from it. That player discards that card. Put up to one target card in exile into its owners graveyard.
+
+Ravenous Grumbo
+rules_text: Devour 2 [i](As this creature enters, you may sacrifice any number of creatures. This creature enters with twice that many +1/+1 counters on it.)[/i]
+When this creature enters, target creature an opponent controls gets -X/-X where X is this creature's power, then create half X Clue tokens, rounded down. => Devour 2
+When this creature enters, target creature an opponent controls gets -X/-X where X is this creature's power, then create a Clue token for each creature that died this turn.
+pt: 0/0 => 2/2
+
+Choose Goose
+rules_text: {T}, Discard two cards that share a mana cost: Draw three cards. [i]({1}{U} and {U}{U} have different costs.)[/i] => {T}: Reveal the top card of your library, you may behold a card with the same mana cost. Draw a card, then discard a card unless you beheld a card.({1}{U} and {U}{U} have different costs.)
+
+PB's Sweater
+rules_text: Flash
+When PB's Sweater enters, attach it to target creature you control. That creature gains indestructible until end of turn.
+Equipped creature gets +1/+1.
+Equip {2} => Flash
+When PB's Sweater enters, attach it to target creature you control. That creature gains hexproof until end of turn.
+Equipped creature gets +1/+1.
+Equip {2}
+
+Bear Emcee
+cost: {5}{G} => {3}{G}
+
+Mass Surveillance
+rules_text: Whenever a creature enters, surveil 1.
+When this enchantment leaves the battlefield, return up to three other instant, sorcery, and/or relic cards from your graveyard to your hand. [i](Noncreature artifacts and enchantments are relics.)[/i] => Whenever a creature enters, surveil 1.
+Whenever you sacrifice this enchantment, return up to three other instant, sorcery, and/or relic cards from your graveyard to your hand. [i](Noncreature artifacts and enchantments are relics.)[/i]
+
+The Porcelain Lamb
+cost: {2}{W} => {1}{W}
+
+Grass Wizard
+pt: 1/1 => 2/2
+
+Huntress Wizard
+rules_text: Reach, trample
+Discard a card: Huntress Wizard explores. [i](Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)[/i] => Reach, trample
+{1}, Discard a card: Huntress Wizard explores. [i](Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.)[/i]
+
+Giuseppe's Signet
+rules_text: {T}: Add {C}.
+{T}, Discard a card: Add one mana of any color. => This artifact enters tapped.
+{T}: Add {C}.
+{T}, Discard a card: Add one mana of any color.
+
+Earl of Lemongrab
+cost: {W}{B} => {2}{W}{B}
+rules_text: At the beginning of your upkeep, if you control three or more tapped Candy creatures, each opponent loses 2 life and you gain 2 life. => At the beginning of your end step, if you control three or more tapped Candy creatures, each opponent loses 2 life and you gain 2 life.
+pt: 2/2 => 3/4
+
+Mr. Cupcake
+cost: {W} => {1}{W}
+
+Holotome
+rules_text: {3}, {T}: Scry 1. This ability costs {1} less to activate for each other relic you control.
+{5}, {T}: Draw a card. This ability costs {1} less to activate for each other relic you control. [i](Noncreature artifacts and enchantments are relics.)[/i] => {3}, {T}: Scry 1. This ability costs {1} less to activate for each other relic you control.
+{7}, {T}: Draw a card. This ability costs {1} less to activate for each other relic you control. [i](Noncreature artifacts and enchantments are relics.)[/i]
+
+Inevitable Return
+cost: {3}{B}{B} => {2}{B}{B}
+
+Grass Sword
+rules_text: Flash
+Enchant creature
+Enchanted creature gets +2/+2 and has trample.
+When Grass Sword leaves your graveyard, draw a card => Enchant creature
+Enchanted creature has trample.
+When Grass Sword enters your graveyard from the battlefield, you may search your library for a Plant creature card, reveal it, put it into your hand, then shuffle.
+
+Knife Storm
+cost: {1}{R}{R} => {2}{R}{R}
+
+Psychic Stalemate
+rules_text: If you control an Island, you may exile a nontoken creature you control rather than pay this spell's mana cost.
+Counter target creature spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard. => If you control an Island, you may discard creature rather than pay this spell's mana cost.
+Counter target creature spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard.
+
+Duke of Nuts
+
+Breakfast in Bed
+
+Betty Grof, Magic Woman
+
+Ricardio, The Heart Guy
+pt: 2/2 => 3/4
+
+Uncle Gumbald
+
+Flametongue Newt in Boots
+
+Up All Night Grinding
+
+Crystal Jailers
+
+Skyhooks
+
+Echo of Eons
+
+Shower Thoughts
+
+Magic Man, Transmografier
+
+Shadow Ritual
+
+Flame King
+
+Flamethrower
+
+Frightening Bolt
+
+50th Dead World
+
+Viral Outbreak
+
+Flute Duet
+
+Lyrical Duet
+
+String Duet
+
+Forge the Guardians
+
+Vespertine Vista
+rules_text: {T}: Add {C}.
+{T}, Pay 1 life, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle. Activate only as a sorcery. => {T}: Add {C}.
+{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle. Activate only as a sorcery.
+
+Patience's Patient Plan
+
+Bucket Knight
+
+Nightmare Princess
+
+Blastronaut
+
+Ice Scouts
+
+Soul Stone
+
+Foodboys
+
+Frighten
+
+Tyranny to Transcendentalism
+cost: {W} => {1}{W}
+
+Grapple with the Past
+
+Tiny Tiller
+
+Improvised Heroism
+
+Storytelling
+
+Gumcrafting
+
+Raggedy Princess
+
+Snow Golem
+
+Tiny, Micro Manticore
+rules_text: Flying, haste
+Tiny can't block.
+Tiny escapes with a +1/+1 counter on him.
+Escape—{R}, Discard a card [i](You may cast this card from your graveyard for its escape cost.)[/i] => Flying, haste
+Tiny can't block.
+Tiny escapes with a +1/+1 counter on him.
+Escape—{2}{R}, Discard a card [i](You may cast this card from your graveyard for its escape cost.)[/i]
+
+Pond Nymphs
+pt: 1/1 => 1/2
+
+Gunter, The First Bearer
+
+Giant Lemon Snail
+pt: 1/3 => 1/2
+
+Lemoncrafting
+
+Unrelenting Raccoon
+rules_text: When this creature dies, return it from your graveyard to the battlefield with a finality counter on it. [i](If a creature with a finality counter on it would die, exile it instead.)[/i]
+Whenever one or more creature cards leave your graveyard, remove a finality counter from this creature. => Whenever this or another creature card leaves your graveyard, put a +1/+1 counter on target creature you control.
+Escape {2}{G}, Exile three other cards from your graveyard. [i](You may cast this card from your graveyard for its escape cost.)[/i]
+
+Overstretch
+
+T.V., Pup Detective
+
+Shelby
+
+Jake, the Dog
+
+BMO, Little Wanderer
+
+Space Lard
+
+Bluescape
+
+Greenscape
+
+Redscape
+
+Whitescape
+
+Blackscape
+
+Hive of the Star
+
+Lub-Glubs
+
+Slumber Party
+
+Haphazard Excavation
+
+Old Wizards
+
+Bubblegum's Command
+
+The Morrow
+
+Next-Level Super Organism
+
+Lemonhope, Sour Savior
+
+Saltburn
+
+Giant Ant Creature
+
+Cadebra, Novice Magician
+
+Grassy Gatekeeper
+rules_text: This spell can't be countered.
+Vigilance, Trample
+Whenever this creature enters or attacks, return target land from your graveyard to the battlefield. => This spell can't be countered.
+Vigilance, trample
+Whenever this creature enters or attacks, return target land from your graveyard to the battlefield.
+
+Party Pat
+
+Burn Down the Town
+
+Lady Rainicorn
+
+Bugbear Brawlers
+
+Grass Demon
+pt: 1/1 => 1/2
+
+Darren, Ancient Sleeper
+
+Glass Boy
+
+Class Project
+
+The Enchiridion
+
+Viola, Aspiring Actress
+
+Jermaine, Abstract Artist
+
+Lumpy Space Princess
+cost: {C} => {3}
+
+Citric Oppression
+
+Syr Slicer
+
+Banana Man
+
+Hall of Egress
+
+Lurking Guardian
+rules_text: Flash
+When this creature enters, choose target card with an Adventure in your graveyard or you own in exile. You may cast it as an Adventure without paying its mana cost. => Flash
+When this creature enters, choose target card with an Adventure in your hand, graveyard, or you own in exile. You may cast it as an Adventure without paying its mana cost.
+
+Sea Lard
+
+Wolf Lard Pack
+
+Wildberry Princess
+
+Xergiok, The Flagelator
+
+Mo, Paternal Roboticist
+
+Starchy, the Gravedigger
+
+Spader Peterson, Star Pupil
+
+Warped Coyote
+rules_text: When this creature enters, create a 1/1 green Coyote Mutant creature token.
+Scavenge {4}{G} [i]({4}{G}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card's power on target creature. Scavenge only as a sorcery.)[/i] => This creature can't be blocked by creatures with power 2 or less.
+Scavenge {4}{G} [i]({4}{G}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card's power on target creature. Scavenge only as a sorcery.)[/i]
+pt: 3/3 => 4/4
+
+Lemonjohn, Tart Titan
+
+Bufo, Former Dark Wizard
+
+Billy, Hero of Legend
+
+Wizard Streets
+
+Inquisitive Looting
+
+Fight King's Arena
+
+The Drift
+
+Sweet P, Precious Boy
+
+Grody Ghost
+cost: {2}{B} => {1}{B}
+
+Simon Petrikov
+
+Catpile
+
+Devious Prank
+
+Floop the Pig
+
+Cripple
+
+Decapitate
+
+Feed the Swarm
+
+Snuff
+
+Searing Lick
+
+Banana Soloist
+
+Grapple
+
+New Death
+cost: {4}{B}{B} => {5}{B}
+pt: 1/1 => 3/3
+
+Gloat
+cost: {1}{R} => {2}{R}
+
+Frozen Blades
+rules_text: Gear up twice, then Frozen Blades deals damage to any target equal to the number of equipment you control. [i](To gear up, create a colorless Equipment artifact token with “Equipped creature gets +1/+1.” and Equip {2}.)[/i] => Gear up twice, then Frozen Blades deals damage to target creature equal to the number of equipment you control. [i](To gear up, create a colorless Equipment artifact token with “Equipped creature gets +1/+1.” and Equip {2}.)[/i]
+
+Pulp Artist
+rules_text: When this creature enters, create a 1/1 white Candy Citizen creature token.
+Whenever a creature you control dies, each opponent loses 1 life and you gain 1 life. => When this creature enters, create a 1/1 white Candy Citizen creature token.
+Whenever a creature you control dies, each opponent loses 1 life.
+pt: 0/1 => 1/2
+
+Royal Regiment
+
+Finn, Seasoned Adventurer
+
+DNA Seeker
+rules_text: Flying
+Whenever this Vehicle attacks, look at the top card of your library. If it's a creature card, you may reveal it and put it into your hand.
+Crew 1 => Flying
+Whenever this Vehicle attacks, look at the top card of your library. If it's a creature card, you may reveal it and put it into your hand. If you don't, create a Clue token.
+Crew 1
+pt: 3/2 => 3/3
+
+Aunt Lolly
+rules_text: When Aunt Lolly enters, create a 1/1 white Candy Citizen creature token.
+Whenever you cast or copy a spell, you may tap two untapped Candy creatures you control. If you do, each opponent loses 1 life and you gain that much life. => When Aunt Lolly enters, create a 1/1 white Candy Citizen creature token.
+Whenever you cast or copy a spell, you may tap an untapped Candy creature you control. If you do, each opponent loses 1 life and you gain that much life.
+
+The Farm, Unwreckable
+cost: {5}{R}{G} => {3}{R}{G}
+rules_text: Trample
+Whenever a creature attacks you, The Farm fights that creature. => Trample, hexproof
+The Farm attacks each combat if able.
+Whenever a creature attacks you, The Farm fights that creature.
+
+Flame Lord's Greeting
+
+Well of Power
+
+Princess Bubblegum
+
+King of Ooo
+
+Boneyfly
+rules_text: Flying
+When this creature enters or dies, mill two cards. => Flying
+When this creature enters, mill three cards.
+
+Radiation
+
+Glimpse the Multiverse
+
+Nuclear Fallout
+
+Mystic Virus
+cost: {1}{G}{U} => {G}{U}{U}
+rules_text: Flash
+When this artifact enters, you may counter target spell.
+Whenever this artifact or another relic enters, you may have this artifact become a 2/2 Construct creature with flying in addition to its other types until end of turn. => Flash
+When this artifact enters, you may counter target spell.
+Whenever this artifact or another relic enters, you may have this artifact become a 3/2 Construct creature with flying in addition to its other types until end of turn.
+
+Delivery Drone
+
+Chthonian Nightmare
+
+Risky Scrounging
+cost: {2}{G} => {1}{G}
+
+Mr. Pig
+pt: 1/1 => 1/3
+
+Whisper Dan, The Silent King
+
+Olympus Mons
+
+Hot Dog Knights
+
+Marrow Muncher
+pt: 1/1 => 2/1
+
+Ember Wolves
+
+Pull Down
+
+Malefic Tutor
+
+Tidal Wave
+
+Betty's Schemes
+rules_text: Return target instant or sorcery card from your graveyard to your hand.
+Overload {4}{UR}{UR} [i](You may cast this spell for its overload cost. If you do, change “target” in its text to “each.”)[/i] => Return target instant or sorcery card from your graveyard to your hand. Exile Betty's Schemes.
+Overload {4}{UR}{UR} [i](You may cast this spell for its overload cost. If you do, change “target” in its text to “each.”)[/i]
+
+Fiery Temper
+
+Dead World Descent
+
+GOLB, Entropy Manifest
+rules_text: Convoke, delve
+Flying, vigilance, trample, haste, indestructible
+If GOLB would be put into a graveyard from anywhere, exile it instead.
+You may cast this card from exile. => Convoke, delve
+Flying, vigilance, trample, haste, indestructible
+If GOLB would be put into a graveyard from anywhere, exile it instead.
+You may cast GOLB from exile.
+
+Thrumming Worm
+
+Wizardlings
+
+Saccharine Anthem
+
+Dad's Holomessage
+
+The Mother Gum
+
+Confounding Riddle
+
+Cousin Chicle
+
+Dr. Gross, Gene Splicer
+rules_text: Pay 1 life, Sacrifice another creature: Draw a card.
+Pay 3 life, Discard a card, Exile two creature cards from your graveyard: Create a tapped token copy of one of the exiled cards except it has base power and toughness equal to the other exiled card. => Pay 1 life, Sacrifice another creature: Draw a card.
+Pay 3 life, Exile two creature cards from your graveyard: Create a tapped token copy of one of the exiled cards except it has base power and toughness equal to the other exiled card.
+
+The Notorius Pup Gang
+pt: 2/2 => 2/1
+
+Stasis Talismen
+
+Haughty Glassware
+
+Angler Lard
+
+Conjecture Beast
+
+The Lich
+cost: {3}{B}{B} => {B}{B}{B}
+
+Thunder Boar
+
+Fruit Witch
+rules_text: [i]Snack[/i] — Whenever you gain your third life each turn, each opponent loses 2 life. => Whenever you sacrifice a permanent, each opponent loses 1 life.
+
+Life, Soul Sculptor
+pt: 2/3 => 4/4
+
+Manish Man
+
+Orb Wizard
+
+Octopolitician
+
+Grand Master Wizard
+
+Stickytongue Lizard
+rules_text: {1}, Sacrifice an artifact: This creature deals 1 damage to target player. => Sacrifice a relic: This creature deals 1 damage to target player. [i](Noncreature artifacts and enchantments are relics.)[/i]
+
+Banana Guard 500
+rules_text: Flying => Flying
+When this creature attacks, target creature you control gains flying until end of turn.
+
+Y5, Formerly Y4
+
+Bird Squadron
+
+Evil Ocean
+
+Firecrown Berserker
+
+Finn, the Human
+
+Wildberry Kingdom
+
+Castle Lemongrab
+
+Beautopia
+
+Slime Kingdom
+
+Death, Soul Gardener
+
+Wizard City
+
+Fire Kingdom
+
+Gumbaldia
+
+Glass Kingdom
+
+Candy Kingdom
+
+Breakfast Kingdom
+
+Itchy-Butt Dragon
+
+Syr Rattleballs
+
+Entropic Amalgam
+cost: {6}{C}{C} => {6}{B}{G}
+rules_text: Annihilator 1 [i](Whenever this creature attacks, defending player sacrifices a permanent.)[/i] => This spell costs {1} less to cast for each creature you own in exile and in your graveyard.
+Deathtouch, trample [i](A creature with deathtouch and trample only needs to assign one damage per blocking creature.)[/i]
+pt: 7/6 => 7/7
+
+Honey Man
+
+Slime Princess
+cost: {1}{G}{G} => {2}{G}
+rules_text: {2}: Exile target card from a graveyard. If it was a relic card, put a +1/+1 counter on Slime Princess. => {G}: Exile target card from a graveyard. If it was a relic card, put a +1/+1 counter on Slime Princess.
+pt: 2/2 => 2/3
+
+Breakfast Princess
+
+Clown Nurse
+
+Simon Petrikov
+
+Sign Zombies
+
+Crab Demon
+
+Hateful Faeries
+
+Flame Princess
+
+Scarab, God Auditor
+cost: {2}{W}{W} => {1}{W}{W}
+
+Hair Ape
+
+Fionna Campbell
+cost: {2}{G}{G} => {2}{G}
+
+Briberry
+
+Abraham Lincoln
+
+Jake Junior, Bohemian
+
+Charlie, Card Reader
+
+Muscle Princess
+
+Festive Nutler
+
+Space Moth
+
+Bear
+
+Goblin
+
+Vampire
+
+Bird Army
+
+Wizard
+
+Robot
+
+Spirit
+
+Elemental
+
+Food
+
+Pacifism
+
+Equipment
+
+Clue
+
+Clue
+
+Clue
+
+Clue
+
+Clue
+
+Treasure
+
+Treasure
+
+Treasure
+
+Treasure
+
+Treasure
+
+Music
+
+Detective
+
+Spider
+
+CANON MECHANICS
+
+James Baxter, Good Dude
+
+Fealty to Bubblegum
+
+Varmint
+
+Kim Kil Whan, Landlord
+
+Royal Regiment
+
+Glassassin
+
+Patience's Patient Plan
+
+Patience's Patient Plan
+
+Wizard Streets
+
+CUSTOM MECHANICS
+
+Petrikov's Descent
+
+Zombie
+
+Candy Giant
+
+Dad's Holomessage
+
+Prismo, The Wishmaster
+cost: {X}{3} => {X}{2}
+
+Candy Soldier
+
+Candy Citizen
+
+Wizard Streets
+
+TWO COLOR ARCHETYPES
+rules_text: {W}{U}: [b]CANDY CONTROL [/b]Gather a crowd of loyal candy citizens and overwhelm your opponent with incremental advantage.
+{U}{B}: [b]PROWESS[/b] Use a bevy of cheap noncreature spells to trigger abilities.
+{B}{R}: [b]MATHEMATICAL [/b]Cast as many spells as you can with Music tokens and cantrips, then drop a mathematical haymaker.
+{R}{G}: [b]MODIFIED[/b] Build up your creatures with equipment, auras, and counters to beat down.
+{G}{W}: [b]SNACKING[/b] Use food and lifelink to gain 3 life in a turn to trigger abilities.
+{W}{B}: [b]SACRIFICE [/b]Sacrifice various permanent types for value and to trigger aristocrat abilities.
+{U}{R}: [b]MADNESS[/b] Turn discarding into advantage with a council of insane wizards.
+{B}{G}: [b]GRAVEYARD[/b] Get cards into your graveyard, then use it as a resource with abilities like delve and disturb.
+{R}{W}: [b]EXILE CASTING[/b] Form a band of adventurers that reduce the cost of cards you play from exile.
+{G}{U}: [b]RELICS [/b]Gather secrets of the past to power up your creatures. => {W}{U}: [b]RELIC CONTROL [/b]Leverage your relics for incremental advantage and sacrifice them for powerful effects.
+{U}{B}: [b]PROWESS[/b] Use a bevy of cheap noncreature spells to trigger abilities.
+{B}{R}: [b]MATHEMATICAL [/b]Cast as many spells as you can with Music tokens and cantrips, then drop a mathematical haymaker.
+{R}{G}: [b]MODIFIED[/b] Build up your creatures with equipment, auras, and counters to beat down.
+{G}{W}: [b]GO WIDE[/b] Gather an army of little guys, then pump them up.
+{W}{B}: [b]ATTRITION[/b] Gum up the board with candy and chip away at the opponents life.
+{U}{R}: [b]MADNESS[/b] Turn discarding into advantage with a council of insane wizards.
+{B}{G}: [b]GRAVEYARD[/b] Get cards into your graveyard, then use it as a resource with abilities like delve and scavenge.
+{R}{W}: [b]EXILE CASTING[/b] Form a band of adventurers that reduce the cost of cards you play from exile.
+{G}{U}: [b]RELIC HOARD [/b]Gather secrets of the past to power up your creatures.
+
+Space Elves
+
+Dad's Holomessage
+
+Cake
+
+Ghost Fly
+
+Elise, Ailing Mother
+
+Cinnamon Bun, Half Baked
+rules_text: [i]Adventurous[/i] — Whenever a permanent with an adventure enters under your control, transform Cinnamon Bun. => [i]Adventurous[/i] — Whenever a permanent with an adventure enters under your control, put a +1/+1 counter on Cinnamon Bun.
+pt: 2/1 => 1/2
+
+Inquisitive Whywolf
+rules_text: Whenever this creature enters or transforms into Inquisitive Whywolf, create a Clue token.
+At the beginning of each upkeep, if no spells were cast last turn, transform this creature. => At the beginning of each upkeep, if no spells were cast last turn, create a Clue token.
+pt: 3/3 => 4/3
+
+Breezy, Reluctant Heir
+type: Legendary Creature — Insect => Legendary Creature — Insect Noble
+rules_text: Flying
+[i]Snack[/i] — Whenever you gain your third life each turn, transform Breezy. => Flying
+[i]Snack[/i] — Whenever you gain your third life each turn, put a +1/+1 counter on Breezy
+{2}, Sacrifice a relic: You gain 3 life.
+
+Root Beer Guy
+rules_text: When Root Beer Guy enters, create a Clue token.
+Disturb—{4}{W}, Sacrifice a relic [i](You may cast this card from your graveyard transformed for its disturb cost.)[/i] => When Root Beer Guy enters, create a Clue token.
+{4}{W}, Sacrifice a relic, exile this card from your graveyard: Create a legendary 4/4 black Candy Zombie creature token named “Dirt Beer Guy.” Active only as a sorcery.
+
+Bureaucratic Burg
+type: Creature => Creature — Zombie
+rules_text: This creature enters with four ice counters on it
+Whenever you cast a noncreature spell, remove an ice counter from this creature. Then if it has no ice counters on it, transform it. => This creature enters with three ice counters on it.
+Whenever you cast a noncreature spell, remove an ice counter from this creature. Then if it has no ice counters on it, sacrifice it and create four 2/2 black Zombie creature tokens.
+
+
+VERSION 75 CHANGELOG
 ====================
 
 
