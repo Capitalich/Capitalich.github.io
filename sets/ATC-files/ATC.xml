@@ -5,7 +5,7 @@
 			<name>ATC</name>
 			<longname>Adventure Time Cube</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-14</releasedate>
+			<releasedate>2026-12-22</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -2369,8 +2369,8 @@ Mathematical! (When you cast this spell, copy it for each spell you cast before 
 		</card>
 		<card>
 			<name>Psychic Stalemate</name>
-			<text>If you control an Island, you may discard creature rather than pay this spell&apos;s mana cost.
-Counter target creature spell. If that spell is countered this way, exile it instead of putting it into its owner&apos;s graveyard.</text>
+			<text>If you control an Island, you may discard a creature card rather than pay this spell&apos;s mana cost.
+Counter target creature spell.</text>
 			<set rarity="rare" picurl="https://capitalich.github.io/sets/ATC-files/img/138.png" num="84">ATC</set>
 			<prop>
 				<layout>normal</layout>
@@ -3563,7 +3563,7 @@ Whenever Cadebra attacks, you may discard a card. If you do, reveal cards from t
 			<name>Grassy Gatekeeper</name>
 			<text>This spell can&apos;t be countered.
 Vigilance, trample
-Whenever this creature enters or attacks, return target land from your graveyard to the battlefield.</text>
+Whenever this creature enters or attacks, return target land card from your graveyard to the battlefield.</text>
 			<set rarity="rare" picurl="https://capitalich.github.io/sets/ATC-files/img/207.png" num="217">ATC</set>
 			<prop>
 				<layout>normal</layout>
@@ -3730,7 +3730,7 @@ Remove a +1/+1 counter from Glass Boy: Exile the top card of your library. You m
 		<card>
 			<name>The Enchiridion</name>
 			<text>{T}: Add one mana of any color.
-{2}{W}{U}{B}{R}{G}, {T}, Sacrifice The Enchiridion: Discover 3, Discover 4, Discover 5.</text>
+{W}{U}{B}{R}{G}, {T}, Sacrifice The Enchiridion: Discover 3, Discover 4, Discover 5.</text>
 			<set rarity="rare" picurl="https://capitalich.github.io/sets/ATC-files/img/216.png" num="304">ATC</set>
 			<prop>
 				<layout>normal</layout>
@@ -5320,9 +5320,9 @@ Pay 3 life, Exile two creature cards from your graveyard: Create a tapped token 
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>The Notorius Pup Gang</name>
-			<text>The Notorius Pup Gang can&apos;t block.
-When The Notorius Pup Gang dies, create a 1/1 white Candy Citizen creature token.</text>
+			<name>The Notorious Pup Gang</name>
+			<text>The Notorious Pup Gang can&apos;t block.
+When The Notorious Pup Gang dies, create a 1/1 white Candy Citizen creature token.</text>
 			<set rarity="rare" picurl="https://capitalich.github.io/sets/ATC-files/img/310.png" num="133">ATC</set>
 			<prop>
 				<layout>normal</layout>
@@ -6265,7 +6265,7 @@ Frizzap deals 1 damage to any target.</text>
 		<card>
 			<name>Fionna Campbell</name>
 			<text>[+1]: Untap target permanent.
-[+0]: Create Cake, a legendary 2/1 green Cat creature token with haste.
+[0]: Create Cake, a legendary 2/1 green Cat creature token with haste.
 [-2]: Put two +1/+1 counters on target creature you control. If that creature&apos;s name is Cake, you may have it fight another target creature.</text>
 			<set rarity="rare" picurl="https://capitalich.github.io/sets/ATC-files/img/356.png" num="210">ATC</set>
 			<prop>
@@ -6305,7 +6305,7 @@ Create two tapped Treasure tokens.</text>
 		<card>
 			<name>Abraham Lincoln</name>
 			<text>Whenever you cast a red spell, put a loyalty counter on Abraham.
-[+0]: Create a treasure token.
+[0]: Create a treasure token.
 [-3]: Abraham deals X damage to target creature, where X is your devotion to red as this ability is activated. Excess damage is dealt to that creature&apos;s controller instead.</text>
 			<set rarity="rare" picurl="https://capitalich.github.io/sets/ATC-files/img/358.png" num="149">ATC</set>
 			<prop>

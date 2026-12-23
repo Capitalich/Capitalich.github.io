@@ -3101,7 +3101,7 @@
 			}
 		},
 		{
-			"name": "The Notorius Pup Gang",
+			"name": "The Notorious Pup Gang",
 			"rarity": "special",
 			"mana_cost": "{B}",
 			"type": "Legendary Creature — Candy Rogue",
@@ -4523,7 +4523,7 @@
 	1 Confounding Riddle
 	1 Cousin Chicle
 	1 Dr. Gross, Gene Splicer
-	1 The Notorius Pup Gang
+	1 The Notorious Pup Gang
 	1 Stasis Talismen
 	1 Haughty Glassware
 	1 Angler Lard

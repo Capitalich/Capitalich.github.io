@@ -1,4 +1,53 @@
-﻿VERSION 76 CHANGELOG
+﻿VERSION 77 CHANGELOG
+====================
+
+The Notorious Pup Gang added.
+
+The Notorius Pup Gang removed.
+
+Psychic Stalemate
+rules_text: If you control an Island, you may discard creature rather than pay this spell's mana cost.
+Counter target creature spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard. => If you control an Island, you may discard a creature card rather than pay this spell's mana cost.
+Counter target creature spell.
+
+Grassy Gatekeeper
+rules_text: This spell can't be countered.
+Vigilance, trample
+Whenever this creature enters or attacks, return target land from your graveyard to the battlefield. => This spell can't be countered.
+Vigilance, trample
+Whenever this creature enters or attacks, return target land card from your graveyard to the battlefield.
+
+The Enchiridion
+rules_text: {T}: Add one mana of any color.
+{2}{W}{U}{B}{R}{G}, {T}, Sacrifice The Enchiridion: Discover 3, Discover 4, Discover 5. => {T}: Add one mana of any color.
+{W}{U}{B}{R}{G}, {T}, Sacrifice The Enchiridion: Discover 3, Discover 4, Discover 5.
+
+Fionna Campbell
+rules_text: [+1]: Untap target permanent.
+[+0]: Create Cake, a legendary 2/1 green Cat creature token with haste.
+[-2]: Put two +1/+1 counters on target creature you control. If that creature's name is Cake, you may have it fight another target creature. => [+1]: Untap target permanent.
+[0]: Create Cake, a legendary 2/1 green Cat creature token with haste.
+[-2]: Put two +1/+1 counters on target creature you control. If that creature's name is Cake, you may have it fight another target creature.
+special_text: [+1]: Untap target permanent.
+[+0]: Create Cake, a legendary 2/1 green Cat creature token with haste.
+[-2]: Put two +1/+1 counters on target creature you control. If that creature's name is Cake, you may have it fight another target creature. => [+1]: Untap target permanent.
+[0]: Create Cake, a legendary 2/1 green Cat creature token with haste.
+[-2]: Put two +1/+1 counters on target creature you control. If that creature's name is Cake, you may have it fight another target creature.
+
+Abraham Lincoln
+rules_text: Whenever you cast a red spell, put a loyalty counter on Abraham.
+[+0]: Create a treasure token.
+[-3]: Abraham deals X damage to target creature, where X is your devotion to red as this ability is activated. Excess damage is dealt to that creature's controller instead. => Whenever you cast a red spell, put a loyalty counter on Abraham.
+[0]: Create a treasure token.
+[-3]: Abraham deals X damage to target creature, where X is your devotion to red as this ability is activated. Excess damage is dealt to that creature's controller instead.
+special_text: Whenever you cast a red spell, put a loyalty counter on Abraham.
+[+0]: Create a treasure token.
+[-3]: Abraham deals X damage to target creature, where X is your devotion to red as this ability is activated. Excess damage is dealt to that creature's controller instead. => Whenever you cast a red spell, put a loyalty counter on Abraham.
+[0]: Create a treasure token.
+[-3]: Abraham deals X damage to target creature, where X is your devotion to red as this ability is activated. Excess damage is dealt to that creature's controller instead.
+
+
+VERSION 76 CHANGELOG
 ====================
 
 Fiery Imagination added.
